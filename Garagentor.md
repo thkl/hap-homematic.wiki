@@ -7,6 +7,7 @@ Achtung: Bitte vorher eine Datensicherung machen. Eine falsche Konfiguration des
 ## Konfiguration
 -- Bild fehlt noch --
 Ein Blick auf die existierende [Parameterliste](https://github.com/thkl/homebridge-homematic/wiki/Garagentor) hilft bei der Konfiguration. Bei mir sind ein Aktor HM-LC-Sw1-Pl-CT-R1 und ein Sensor HMIP-SWDO in Verwendung.
+Hinweis: Ein Programm in der CCU stellt sicher, dass der Aktor nach Auslösen innerhalb 1s wieder ausgeschaltet ist.
 
 Pflichtfelder sind:
 * Adresse des Sensors, welcher eine geschlossene Tür anzeigt, z.B. HmIP-RF.0000DA00000000:1.STATE
