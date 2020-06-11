@@ -7,7 +7,9 @@ Achtung: Bitte vorher eine Datensicherung machen. Eine falsche Konfiguration des
 ## Konfiguration
 -- Bild fehlt noch --
 Ein Blick auf die existierende [Parameterliste](https://github.com/thkl/homebridge-homematic/wiki/Garagentor) hilft bei der Konfiguration. Bei mir sind ein Aktor HM-LC-Sw1-Pl-CT-R1 und ein Sensor HMIP-SWDO in Verwendung.
-Hinweis: Ein Programm in der CCU stellt sicher, dass der Aktor nach Auslösen innerhalb 1s wieder ausgeschaltet ist.
+Die richtigen Adressen und Stati können aus der Homematic CCU über das XMLAPI Plugin ausgelesen werden: 
+`http://IP-DER-CCU/addons/xmlapi/statelist.cgi`
+Dies ist wichtig, da z.B. der o.g. Aktor über true/false, der o.g. Sensor über 1/0 Werte arbeitet.
 
 Pflichtfelder sind:
 * Adresse des Sensors, welcher eine geschlossene Tür anzeigt, z.B. HmIP-RF.0000DA00000000:1.STATE
@@ -18,14 +20,10 @@ Bei noch mit angegeben:
 * Die Nachricht (JSON) welche zum Öffnen Aktor gesendet wird: {"on": true, "off": false} 
 * Zeit Sensor Neuabfrage (sek): 18
 
-Die richtigen Adressen und Stati können aus der Homematic CCU über das XMLAPI Plugin ausgelesen werden: http://IP-DER-CCU/addons/xmlapi/statelist.cgi
-
 WICHTIG: 
 * graue Beispielwerte bitte entfernen, damit das config.json nicht korrupt wird. 
 * sämtliche Eingaben ohne " "
-* die json Nachricht kann entweder 1, 0 oder true/false haben. Dies ist vom Typ des Aktors/Sensors (Hm oder HmIP) abhängig. 
-
-Am Ende die HAP Instance auswählen - bei mir "Homematic Garage", da HAP_Homematic die Raumzuordnung aus der CCU übernommen hat.
+Am Ende die HAP Instance auswählen - z.B. "Homematic Garage". Diese muss allerdings vor der Konfiguration angelegt werden.
 -- Bild fehlt noch --
 Wenn die Instanz neu erstellt wurde muss sie unter "Homekit Instanzen / Einstellungen" noch veröffentlicht werden, damit die Geräte in der Apple Home oder Eve App sichtbar werden.
 -- Bild fehlt noch --
