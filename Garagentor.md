@@ -2,6 +2,7 @@ Der Garagentor Service bezieht seine Informationen aus mehreren CCU Geräten.
 Er wird daher als neues "**Besonderes Gerät**" erstellt.
 
 Achtung: Bitte vorher eine Datensicherung machen. Eine falsche Konfiguration des Garagentors führt schnell zum Verlust der Gesamtkonfiguration!
+[Issue #121](https://github.com/thkl/hap-homematic/issues/121)
 
 ## Konfiguration
 -- Bild fehlt noch --
