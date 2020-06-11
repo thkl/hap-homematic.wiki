@@ -16,9 +16,11 @@ Pflichtfelder sind:
 * Wert des Sensors, welcher eine geschlossene Tür anzeigt , z.B. 0
 * Adresse des Aktors, welcher die Tür öffnet, z.B. BidCos-RF.OEQ0000000:1.STATE
 
+Hinweis: in meiner CCU sorgt ein Programm dafür, dass der o.g. Aktor 1s nach Öffnen wieder schließt. 
+
 Bei noch mit angegeben:
 * Die Nachricht (JSON) welche zum Öffnen Aktor gesendet wird: {"on": true, "off": false} 
-* Zeit Sensor Neuabfrage (sek): 18
+* Zeit Sensor Neuabfrage (sek): 5
 
 WICHTIG: 
 * graue Beispielwerte bitte entfernen, damit das config.json nicht korrupt wird. 
@@ -34,4 +36,21 @@ Insbesondere weil Default Werte wie das Delay bei jedem "Bearbeiten" wieder ins 
 Zu finden unter 
 `/usr/local/etc/config/addons/hap-homematic`
 Dafür muss ggf. in der CCU noch SSH freigeschaltet werden (Systemsteuerung - Sicherheit)
+
+Bei mir sieht das so aus:
+`   "name": "Garagentor",`
+   `"Service": "HomeMaticSPGarageDoorAccessory",`
+   `"instance": "fb347482-bcaf-4a85-a6b8-0c1c5e426ace",   `
+   `"settings": {`
+    `"state_sensor_close": "0",`
+    `"state_sensor_open": "",`
+    `"delay_actor_open": null,`
+    `"delay_actor_close": null,`
+    `"message_actor_open": "{\"on\": true, \"off\": false}",`
+    `"message_actor_close": "",`
+    `"sensor_requery_time": 5,`
+    `"address_actor_open": "BidCos-RF.OEQ0000000:1.STATE",`
+    `"address_sensor_close": "HmIP-RF.0000DA00000000:1.STATE"`
+   `}`
+
 Dran denken, den HAP Service neu zu starten (unter "Internes")
