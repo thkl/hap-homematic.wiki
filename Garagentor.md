@@ -8,7 +8,7 @@ Achtung: Bitte vorher eine Datensicherung machen. Eine falsche Konfiguration des
 <br>
 Ein Blick auf die existierende [Parameterliste](https://github.com/thkl/homebridge-homematic/wiki/Garagentor) hilft bei der Konfiguration. Bei mir sind ein Aktor HM-LC-Sw1-Pl-CT-R1 und ein Sensor HMIP-SWDO in Verwendung.<br>
 Die richtigen Adressen und Stati können aus der Homematic CCU über das XMLAPI Plugin ausgelesen werden: <br>
-`http://IP-DER-CCU/addons/xmlapi/statelist.cgi`<br>
+[http://IP-DER-CCU/addons/xmlapi/statelist.cgi](http://IP-DER-CCU/addons/xmlapi/statelist.cgi)<br>
 Dies ist wichtig, da z.B. der o.g. Aktor über true/false, der o.g. Sensor über 1/0 Werte arbeitet.<br><br>
 
 Pflichtfelder sind:
