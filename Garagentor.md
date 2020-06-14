@@ -1,7 +1,7 @@
 Der Garagentor Service bezieht seine Informationen aus mehreren CCU Geräten.
 Er wird daher als neues "**Besonderes Gerät**" erstellt.
-
-Achtung: Bitte vorher eine Datensicherung machen. Eine falsche Konfiguration des Garagentors führt schnell zum Verlust der Gesamtkonfiguration!
+![](https://github.com/thkl/hap-homematic/raw/master/doc/wiki/Garagentor-NewService.png)
+**Achtung: Bitte vorher eine Datensicherung machen. Eine falsche Konfiguration des Garagentors führt schnell zum Verlust der Gesamtkonfiguration!**
 [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
 
 ## Konfiguration
@@ -27,9 +27,9 @@ WICHTIG:
 * sämtliche Eingaben ohne " "
 
 Am Ende die HAP Instance auswählen - z.B. "Homematic Garage". Diese muss allerdings vor der Konfiguration angelegt werden.<br>
--- Bild fehlt noch --<br>
 Wenn die Instanz neu erstellt wurde muss sie unter "Homekit Instanzen / Einstellungen" noch veröffentlicht werden, damit die Geräte in der Apple Home oder Eve App sichtbar werden.<br>
--- Bild fehlt noch --
+![](https://github.com/thkl/hap-homematic/raw/master/doc/wiki/Garagentor-PublishDevice.png)
+<br>
 
 ## Manueller Modus:
 Wenn das Garagentor "wie von selbst aus der Liste verschwindet" lohnt sich ein Blick auf das config.json, 
