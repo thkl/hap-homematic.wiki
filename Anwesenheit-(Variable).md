@@ -1,5 +1,5 @@
 ## Vorbereitung
-Sofern eine neue Homekit Instanz gewünscht ist, diese zunächst unter "Homekit Instanzen / Instanzen bearbeiten" definieren.
+Sofern eine neue [HomeKit Instanz](https://github.com/thkl/hap-homematic/wiki/Instanzen) gewünscht ist, diese zunächst unter "Homekit Instanzen / Instanzen bearbeiten" definieren.
 Für die Erkennung der Anwesenheit nutze ich das CCU Addon "[HM-pdetect](https://homematic-forum.de/forum/viewtopic.php?f=18&t=23907)" in Verbindung mit meiner Fritzbox
 
 ## Konfiguration
