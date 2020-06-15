@@ -4,7 +4,7 @@ Dieses Gerät ist in der Rubrik besondere Geräte zu finden. Wähle dazu den Ser
 
 ![](https://github.com/thkl/hap-homematic/raw/master/doc/wiki/wiki_ccu_corethermo.png)
 
-Gib dem Gerät einen Namen unter dem es in HomeKit erscheinen soll. Zusätzlich wähle die Instanz aus in der es eingebunden werden soll.
+Gib dem Gerät einen Namen unter dem es in HomeKit erscheinen soll. Zusätzlich wähle die [HomeKit Instanz](https://github.com/thkl/hap-homematic/wiki/Instanzen) aus in der es eingebunden werden soll.
 
 Nach dem Klick auf Fertigstellen erscheint dieses Gerät in HomeKit dann als Temperatursensor. Wenn Du Eve als Client benutzt, wird Dir noch eine Historie der Temperatur angezeigt.
 
