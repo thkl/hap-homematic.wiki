@@ -1,5 +1,5 @@
 ## Vorbereitung
-Sofern eine neue Homekit Instanz gewünscht ist, diese zunächst unter "Homekit Instanzen / Instanzen bearbeiten" definieren.
+Sofern eine neue [HomeKit Instanz](https://github.com/thkl/hap-homematic/wiki/Instanzen) gewünscht ist, diese zunächst unter "Homekit Instanzen / Instanzen bearbeiten" definieren.
 ## Konfiguration
 1. Im ersten Schritt ein neues Gerät anlegen und den gewünschten HmIP-PSM mit Kanal 3 "auswählen".
 2. Im nächsten Schritt lässt sich der Service (Switch/Valve) und der gewünschte Subtyp (Schalter, Steckdose, ...) definieren. Zuletzt ist die gewünschte Homekit Instanz auswählen.
