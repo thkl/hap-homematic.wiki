@@ -27,7 +27,7 @@ WICHTIG:
 * sämtliche Eingaben ohne " "
 
 Am Ende die HAP Instance auswählen - z.B. "Homematic Garage". Diese muss allerdings vor der Konfiguration angelegt werden.<br>
-Wenn die Instanz neu erstellt wurde muss sie unter "Homekit Instanzen / Einstellungen" noch veröffentlicht werden, damit die Geräte in der Apple Home oder Eve App sichtbar werden.<br>
+Wenn die [HomeKit Instanz](https://github.com/thkl/hap-homematic/wiki/Instanzen) neu erstellt wurde muss sie unter "Homekit Instanzen / Einstellungen" noch veröffentlicht werden, damit die Geräte in der Apple Home oder Eve App sichtbar werden.<br>
 ![](https://github.com/thkl/hap-homematic/raw/master/doc/wiki/Garagentor-PublishDevice.png)
 <br>
 
