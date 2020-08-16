@@ -20,6 +20,8 @@ Hinweis: in meiner CCU sorgt ein Programm dafür, dass der o.g. Aktor 1s nach Ö
 
 Bei noch mit angegeben:
 * Die Nachricht (JSON) welche zum Öffnen Aktor gesendet wird: {"on": true, "off": false} 
+* Wenn der Aktor nur einen Impuls benötigt kann eine Einschaltzeit in der Message hinzugefügt werden: {"on":true,"onTime":1}
+ (Hier wird der Aktor nach 1 Sek wieder ausgeschalten.)
 * Zeit Sensor Neuabfrage (sek): 5
 
 WICHTIG: 
