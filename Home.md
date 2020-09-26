@@ -19,4 +19,4 @@ _-under construction-_
 #### License
 
 ### Installation
-Download the addon: https://github.com/thkl/hap-homematic/raw/master/addon_installer/hap-homematic-0.0.11.tar.gz and install it via system preferences.
+Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI.
