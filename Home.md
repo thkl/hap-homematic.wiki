@@ -32,7 +32,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
 please open an issue [here](https://github.com/thkl/hap-homematic/issues/new).
 ****
 ### Installation
-Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
+Download the hap-homematicXXXXX.tar.gz file from [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
 
 #### CCU-firewall
 > Please ensure, that your CCU-firewall allows/does not block the usage of the following needed ports:
