@@ -23,6 +23,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Programs](#programs)
 * [Special devices](#special-devices)
 * [Internals](#internals)
+* [HomeKit Services Glossary](#homekit-services-glossary)
 
 ***
 ### Prerequisites
@@ -53,7 +54,7 @@ Download the hap-homematicXXXXX.tar.gz file from [`latest release`](https://gith
 - [x] With a click on the new `HomeKit-Button `in your CCU-systempreferences, who will be redirected to the HAP-Homematic-Config-Web-UI.   
 - [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
 
-_Once you have entered the site, an assistant will welcome you._
+_Once you have entered the site, an assistant will welcome you._ :thumbsup:
 
 #### HTTPS and CCU-User-Management
 Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**, a first step should be:
@@ -106,6 +107,7 @@ we need to enable, that devices within a instance will be published to Homekit.
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_publish-settings_rev0.PNG" alt="Publish settings" width="900"/>
 
 #### Mapping devices to instances
+...
 
 ***
 ...More to come...under construction...
@@ -113,4 +115,12 @@ we need to enable, that devices within a instance will be published to Homekit.
 ### Programs
 ### Special devices
 ### Internals
+### HomeKit Services Glossary
+`HomeMaticWindowsAccessory` - This service provides a window device in HomeKit based on a CCU contact.   
+`HomeMaticPushTheButtonAccessory` - This service provides a switch HomeKit which will press the assigned key at your CCU.   
+`HomeMaticKeyAccessory` - This service provides a programmable switch in HomeKit based on a CCU KEY.   
+`HomematicDoorAccessory` - This service provides a door based on a CCU contact in HomeKit.   
+`HomematicContactSensorAccessory` - This service provides a contact in HomeKit.   
+`HomematicFloorHeatingActuatorAccessory` - tbc
+`...`
 
