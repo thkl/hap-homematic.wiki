@@ -2,12 +2,23 @@ _-under construction-_
 
 <h1 style="display:inline"><img src="https://github.com/thkl/hap-homematic/blob/master/doc/HAP-HomeMatic_LogoBlue.png" style="float:left;"> HAP-HomeMatic - WIKI</h1>
 
-
 ### [`HAP-HomeMatic`](https://github.com/thkl/hap-homematic) is a lightweight add-on for the CCU3 and Rasperrymatic to access your HomeMatic devices from HomeKit.  
 _Note: If you are searching for a homebridge version, please find there the add-on [`homebridge-homematic`](https://github.com/thkl/homebridge-homem_atic)._
 
 ****
+### Table of contents
+* [Prerequisites](#prerequisites) 
+   1. [Issues and not supported devices](#issues-and-not-supported-devices)
+* [Installation](#installation)
+   1. [CCU-firewall](#ccu-firewall)
+* [Getting started](#getting-started)
+   1. [HTTPS and CCU-User-Management](#https-and-ccu-user-management)
+* [Room concept](#room-concept)
+   1. [Creating HAP instances for each room](#creating-hap-instances-for-each-room)
+   1. [Adding HAP instance in HomeKit as a bridge](#adding-hap-instance-in-homekit-as-a-bridge)
+* ... (more to come, under construction)
 
+***
 ### Prerequisites
 
 | Supported | Limits |
@@ -23,7 +34,8 @@ please open an issue [here](https://github.com/thkl/hap-homematic/issues/new).
 ### Installation
 Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
 
-> Please ensure, that your CCU firewall allows/does not block the usage of the following needed ports:
+#### CCU-firewall
+> Please ensure, that your CCU-firewall allows/does not block the usage of the following needed ports:
 * 9874 -> Config WebUI
 * 9875 -> RPC event server
 * 9876 -> RPC event server CuxD (optional)
@@ -35,9 +47,10 @@ Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/l
 - [x] With a click on the new `HomeKit-Button `in your CCU-systempreferences, who will be redirected to the HAP-Homematic-Config-Web-UI.   
 - [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
 
-**Once you have entered the site, an assistant will welcome you.** 
+_Once you have entered the site, an assistant will welcome you._
 
-Nevertheless, if you are you are using **HTTPS** and/or **CCU-user-management**, a first step should be:
+#### HTTPS and CCU-User-Management
+Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**, a first step should be:
 > * Usage of **HTTPS**-version of your CCU-WebUI-page: Enable `HTTPS` also for the HAP-HomeMatic configuration page.                                  
  HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
 > *  Usage of **CCU-user-management** as an optional **AUTHENTIFICATION** for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.
