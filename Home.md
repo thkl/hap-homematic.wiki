@@ -16,10 +16,13 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Room concept](#room-concept)
    1. [Creating HAP instances for each room](#creating-hap-instances-for-each-room)
    1. [Adding HAP instance in HomeKit as a bridge](#adding-hap-instance-in-homekit-as-a-bridge)
-* [Linking devices to instances](#linking-devices-to-instances)
+* [Devices](#devices)
    1. [Publishing settings](#publishing-settings)
-   1. [Device mapping](#device-mapping)
-* ... (more to come, under construction)
+   1. [Mapping devices to instances](#mapping-devices-to-instances)
+* [Variables](#variables)
+* [Programs](#programs)
+* [Special devices](#special-devices)
+* [Internals](#internals)
 
 ***
 ### Prerequisites
@@ -90,7 +93,9 @@ Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance availabl
 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>
 
-### Linking devices to instances
+***
+
+### Devices
 
 After we have integrated all for the moment needed instances with rooms through bridges to the HomeKit-app,
 we need to enable, that devices within a instance will be published to Homekit.
@@ -100,9 +105,12 @@ we need to enable, that devices within a instance will be published to Homekit.
 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_publish-settings_rev0.PNG" alt="Publish settings" width="900"/>
 
-#### Device mapping
+#### Mapping devices to instances
 
 ***
-# ...More to come...under construction...
-
+...More to come...under construction...
+### Variables
+### Programs
+### Special devices
+### Internals
 
