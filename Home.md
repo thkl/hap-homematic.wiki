@@ -1,6 +1,6 @@
 _-under construction-_
 
-<h1 style="display:inline"><img src="https://github.com/thkl/hap-homematic/blob/master/doc/HAP-HomeMatic_LogoBlue.png" style="float:left;"> HAP-HomeMatic - Welcome to the WIKI</h1>
+<h1 style="display:inline"><img src="https://github.com/thkl/hap-homematic/blob/master/doc/HAP-HomeMatic_LogoBlue.png" style="float:left;"> HAP-HomeMatic - WIKI</h1>
 
 
 ### [`HAP-HomeMatic`](https://github.com/thkl/hap-homematic) is a lightweight add-on for the CCU3 and Rasperrymatic to access your HomeMatic devices from HomeKit.  
@@ -58,6 +58,11 @@ To add an HAP instance,
 ![HAP instance picture](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_rev0.PNG)
 
 After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list:   
-[https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG](HAP instance floor picture)
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="800"/>
+
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="900"/>   
+
 ### Adding HAP instance in HomeKit as a bridge 
+Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance available.
+On the receiver side, meaning in our HomeKit app like Home or Eve, we need to add the instance as a new so called bridge, recognized as a room within iOS:
+...
+
