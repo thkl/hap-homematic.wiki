@@ -1,1 +1,20 @@
-Welcome to the hap-homematic wiki!
+<h2 style="display:inline"><img src="doc/HAP-HomeMatic_LogoBlue.png" style="float:left;"> HAP-HomeMatic</h2>
+<h1>Welcome to the HAP-HomeMatic Wiki!</h1>
+
+**HAP-HomeMatic is a lightweight CCU3 / Rasperrymatic-Add-on to access your HomeMatic devices from HomeKit.**
+<br>_Note: If you are searching for a homebridge version, please find there the add-on [`homebridge-homematic`](https://github.com/thkl/homebridge-homem_atic)._<br>
+
+***
+
+### Introduction
+#### Prerequisites:
+While using the add-on within the CCU3 or Rasperrymatic, no additional hardware/software is needed.
+#### Features:
+
+#### Limits:
+
+#### License:
+
+### Installation:
+
+asdasd
