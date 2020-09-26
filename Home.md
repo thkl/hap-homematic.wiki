@@ -15,6 +15,10 @@ _Note: If you are searching for a homebridge version, please find there the add-
 | [CCU3](https://www.homematic-ip.com/produkte/detail/smart-home-zentrale-ccu3.html) | CCU2 model or older is <u>not</u> supported |
 | [Rasperrymatic](https://github.com/jens-maus/RaspberryMatic) | No additional hardware/software is needed |
 
+#### Issues and not supported devices
+* For devices not supported yet
+* or s.th. is not working properly,
+please open an issue [here](https://github.com/thkl/hap-homematic/issues/new).
 ****
 ### Installation
 Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
@@ -38,7 +42,7 @@ Nevertheless, if you are you are using **HTTPS** and/or **CCU-user-management**,
  HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
 > *  Usage of **CCU-user-management** as an optional **AUTHENTIFICATION** for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.
 > * <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
-
+***
 ### Room concept
 HAP, the Homekit Accessory Protocol, does not know a room concept. 
 So when you add one or more devices to a bridge the will appear at the same room as the bridge in your HomeKit client application. Thereof the user experience will be very confused, once you have more than a few devices, you want to integrate.   
@@ -57,14 +61,20 @@ To add an HAP instance,
 
 ![HAP instance picture](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_rev0.PNG)
 
-- [x]After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list.   
+- [x] After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list. The PIN given here you will need in the next step within your iOS app:  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="900"/>      
 
 ### Adding HAP instance in HomeKit as a bridge 
 Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance available.
 - [x] On the receiver side, meaning in our HomeKit app like Home or Eve, we need to add the instance as a new so called bridge, recognized as a room within iOS:
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge1_rev0.PNG" alt="Bridge steps1-3" width="900"/>   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge1_rev0.PNG" alt="Bridge steps1-3" width="900"/>      
 
-> Please enter under 5. the PIN given from your HomeKit-Instances list. <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="900"/>   
+- [x] Please enter under 5. the PIN given from your HomeKit-Instances list.    
 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>
+
+Done so far.
+***
+# ...More to come...under construction...
+
 
