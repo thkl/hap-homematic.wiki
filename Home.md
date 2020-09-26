@@ -9,14 +9,14 @@ _-under construction-_
 ***
 
 ### Introduction
-#### Prerequisites:
-While using the add-on within the CCU3 or Rasperrymatic, no additional hardware/software is needed.
-#### Features:
+#### Prerequisites
+* CCU3 or 
+* Rasperrymatic
+#### Features
+* No additional hardware/software is needed.
+#### Limits
 
-#### Limits:
+#### License
 
-#### License:
-
-### Installation:
-
-asdasd
+### Installation
+Download the addon: https://github.com/thkl/hap-homematic/raw/master/addon_installer/hap-homematic-0.0.11.tar.gz and install it via system preferences.
