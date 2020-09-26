@@ -57,12 +57,14 @@ To add an HAP instance,
 
 ![HAP instance picture](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_rev0.PNG)
 
-After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list:   
-
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="900"/>   
+- [x]After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list.   
 
 ### Adding HAP instance in HomeKit as a bridge 
 Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance available.
-On the receiver side, meaning in our HomeKit app like Home or Eve, we need to add the instance as a new so called bridge, recognized as a room within iOS:
-...
+- [x] On the receiver side, meaning in our HomeKit app like Home or Eve, we need to add the instance as a new so called bridge, recognized as a room within iOS:
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge1_rev0.PNG" alt="Bridge steps1-3" width="900"/>   
+
+> Please enter under 5. the PIN given from your HomeKit-Instances list. <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="900"/>   
+
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>
 
