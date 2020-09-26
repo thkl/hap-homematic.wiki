@@ -34,8 +34,30 @@ Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/l
 **Once you have entered the site, an assistant will welcome you.** 
 
 Nevertheless, if you are you are using **HTTPS** and/or **CCU-user-management**, a first step should be:
-> * If you are using the **HTTPS**-version of your CCU-WebUI-page, you have to enable `HTTPS` for the HAP-HomeMatic configuration page also. HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
-> *  You can use your CCU user management as an optional **AUTHENTIFICATION** for HAP-HomeMatic. If you turn on this feature, you have to call the configuration page from your CCU-WebUI-system preference page to use a valid session. Only CCU-admins are allowed to use the HAP-HomeMatic configuration page, once authentication is turned on.
+> * Usage of **HTTPS**-version of your CCU-WebUI-page: Enable `HTTPS` also for the HAP-HomeMatic configuration page.                                  
+ HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
+> *  Usage of **CCU-user-management** as an optional **AUTHENTIFICATION** for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.
 > * <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
 
-...
+### Room concept
+HAP, the Homekit Accessory Protocol, does not know a room concept. 
+So when you add one or more devices to a bridge the will appear at the same room as the bridge in your HomeKit client application. Thereof the user experience will be very confused, once you have more than a few devices, you want to integrate.   
+
+Therefore HAP-HomeMatic is able to fire up multiple bridges (so called HAP instances). 
+
+### Creating HAP instances for each room
+- [x] During the installation wizzard you may add a instance for each of your rooms, add theese instances to HomeKit and put them into rooms. 
+> From this time on adding a new device to an instance will place this device into the same room as your HAP instance (so called Bridge within HomeKit).
+
+To add an HAP instance, 
+- [x] choose `Edit HomeKit instance` in the left menubar and click on the `New`-button on the right bottom,
+- [x] enter the room name to be appeared in HomeKit in the field `HomeKit instance name`,
+- [x] assign the `HomeMatic room` from the drop-down field,
+- [x] and repeat the last three steps for each room you want to use within your HomeKit app:  
+
+![HAP instance picture](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_rev0.PNG)
+
+After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list:   
+[https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG](HAP instance floor picture)
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="800"/>
+### Adding HAP instance in HomeKit as a bridge 
