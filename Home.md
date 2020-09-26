@@ -3,22 +3,20 @@ _-under construction-_
 <h1 style="display:inline"><img src="https://github.com/thkl/hap-homematic/blob/master/doc/HAP-HomeMatic_LogoBlue.png" style="float:left;"> HAP-HomeMatic - Welcome to the WIKI</h1>
 
 
-**[`HAP-HomeMatic`](https://github.com/thkl/hap-homematic) is a lightweight add-on for the CCU3 and Rasperrymatic to access your HomeMatic devices from HomeKit.**
-<br>_Note: If you are searching for a homebridge version, please find there the add-on [`homebridge-homematic`](https://github.com/thkl/homebridge-homem_atic)._<br>
+### [`HAP-HomeMatic`](https://github.com/thkl/hap-homematic) is a lightweight add-on for the CCU3 and Rasperrymatic to access your HomeMatic devices from HomeKit.  
+_Note: If you are searching for a homebridge version, please find there the add-on [`homebridge-homematic`](https://github.com/thkl/homebridge-homem_atic)._
 
 ****
 
-### Introduction
-#### Prerequisites
-* [CCU3](https://www.homematic-ip.com/produkte/detail/smart-home-zentrale-ccu3.html) or [Rasperrymatic](https://github.com/jens-maus/RaspberryMatic)
-*  No additional hardware/software is needed.
-#### Limits
-* CCU2 model or older not supported
+### Prerequisites
 
-#### Disclaimer
-#### License
+| Supported | Limits |
+| --- | --- |
+| [CCU3](https://www.homematic-ip.com/produkte/detail/smart-home-zentrale-ccu3.html) | CCU2 model or older is <u>not</u> supported |
+| [Rasperrymatic](https://github.com/jens-maus/RaspberryMatic) | No additional hardware/software is needed |
+
 ****
-### CCU-Installation on of add-on
+### Installation
 Download the [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
 
 > Please ensure, that your CCU firewall allows/does not block the usage of the following needed ports:
