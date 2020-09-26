@@ -16,6 +16,9 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Room concept](#room-concept)
    1. [Creating HAP instances for each room](#creating-hap-instances-for-each-room)
    1. [Adding HAP instance in HomeKit as a bridge](#adding-hap-instance-in-homekit-as-a-bridge)
+* [Linking devices to instances](#linking-devices-to-instances)
+   1. [Publishing settings](#publishing-settings)
+   1. [Device mapping](#device-mapping)
 * ... (more to come, under construction)
 
 ***
@@ -60,7 +63,8 @@ Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**,
 HAP, the Homekit Accessory Protocol, does not know a room concept. 
 So when you add one or more devices to a bridge the will appear at the same room as the bridge in your HomeKit client application. Thereof the user experience will be very confused, once you have more than a few devices, you want to integrate.   
 
-Therefore HAP-HomeMatic is able to fire up multiple bridges (so called HAP instances). 
+To overcome, HAP-HomeMatic is concepted to fire up multiple bridges (so called HAP instances). 
+In the next steps we will creating instances in HAP-HomeMatic, link each of them to a specific HomeMatic-room and integrate them afterwards as so called bridges within HomeKit in a iOS app (e.g. Apple Home or Eve) - meaning one bridge per room.
 
 ### Creating HAP instances for each room
 - [x] During the installation wizzard you may add a instance for each of your rooms, add theese instances to HomeKit and put them into rooms. 
@@ -72,7 +76,7 @@ To add an HAP instance,
 - [x] assign the `HomeMatic room` from the drop-down field,
 - [x] and repeat the last three steps for each room you want to use within your HomeKit app:  
 
-![HAP instance picture](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_rev0.PNG)
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_rev0.PNG" alt="HAP instance picture" width="900"/>
 
 - [x] After pushing the `Finish`-button, the new instance will be created and appears in the HomeKit-Instances list. The PIN given here you will need in the next step within your iOS app:  
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_instances_floor_rev0.PNG" alt="HAP instance floor pictur" width="900"/>      
@@ -86,7 +90,18 @@ Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance availabl
 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>
 
-Done so far.
+### Linking devices to instances
+
+After we have integrated all for the moment needed instances with rooms through bridges to the HomeKit-app,
+we need to enable, that devices within a instance will be published to Homekit.
+
+#### Publishing settings
+> Note: This can be also done later, clause-by-clause. It should not be done before the bridge is linked to HomeKit, otherwise each device needs to be mapped within HomeKit manually.
+
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_publish-settings_rev0.PNG" alt="Publish settings" width="900"/>
+
+#### Device mapping
+
 ***
 # ...More to come...under construction...
 
