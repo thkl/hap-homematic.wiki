@@ -10,5 +10,5 @@
 * [Variables](./variables)
 * [Programs](./programs)
 * [Special devices](./special-devices)
-* [Internals](./internals)
+* [Internals & Support](./internals)
 * [Glossary](./glossary)
