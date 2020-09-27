@@ -3,7 +3,7 @@
 ****
 
 ### Table of contents
-* [Prerequisites](./#prerequisites) 
+* [Prerequisites](./prerequisites) 
 * [Installation](#installation)
 * [Getting started](#getting-started)
 * [Room concept | HAP Instances](#room-concept)
