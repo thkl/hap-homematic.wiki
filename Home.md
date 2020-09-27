@@ -34,6 +34,12 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [Garage door](#garage-door)
    1. [HTTP Call](#http-call)
 * [Internals](#internals)
+   1. [Settings](#Settings)
+   1. [Support](#support)
+   1. [Changelog](Changelog)
+   1. [Debugging mode](#debugging-mode)
+   1. [Download log](#download-log)
+   1. [HTTP Call](#http-call)
 * [Glossary](#glossary)
    1. [Services](#services)
    1. [Subytypes of devices](#subytypes-of-devices)
@@ -84,7 +90,7 @@ To overcome, HAP-HomeMatic is concepted to fire up multiple bridges (so called H
 In the next steps we will creating instances in HAP-HomeMatic, link each of them to a specific HomeMatic-room and integrate them afterwards as so called bridges within HomeKit in a iOS app (e.g. Apple Home or Eve) - meaning one bridge per room.
 
 ### Creating HAP instances for each room
-- [x] During the installation wizzard you may add a instance for each of your rooms, add theese instances to HomeKit and put them into rooms. 
+- [x] During the installation wizzard you may add a instance for each of your rooms, add these instances to HomeKit and put them into rooms. 
 > From this time on adding a new device to an instance will place this device into the same room as your HAP instance (so called Bridge within HomeKit).
 
 To add an HAP instance, 
@@ -241,8 +247,8 @@ Refer/integrate to https://github.com/thkl/hap-homematic/wiki/Garagentor
 In the upcoming pop-up  
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_HTTP-get_rev0.PNG" alt="HTTP GET CALL" width="500"/>
 - [x] change the `HomeKit Device name` to be appeared in HomeKit,
-- [x] select a `Service` *HomeMaticSPKeyAccessory* from the drop-down field,
-- [x] enter the correct  `URL` for the HTTP request   
+- [x] select the `Service` *HomeMaticSPKeyAccessory* from the drop-down field,
+- [x] enter the correct  `URL` for the HTTP request, where you want to pull data from,  
 > Note: Currently, only the HTTP-GET method is supported. More to come.
 
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
@@ -250,6 +256,39 @@ In the upcoming pop-up
 ***
 
 ### Internals
+
+#### Settings
+
+##### HTTPS
+- [x] If you are you are using **HTTPS** in your CCU: Enable `HTTPS` also for the HAP-HomeMatic configuration page.                                  
+ HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
+##### CCU-User-Management
+- [x] Usage of `CCU authentification` as an optional security extension for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.  
+
+##### Monitoring
+- [x] Use `Enable Monitoring`, when your Rasperrymatic should relaunch services after a crash.
+
+##### Eve History
+- [x] Use `Disable Eve History`, if you do not use the Eve-app in iOS.   
+> Note: Please have also a look at [FakeGato History](#fakegato-history), if you use Eve history respective FakeGato.
+
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
+
+#### Support
+If you want to **add a devices** you own, which is currently not supported, u may help the developer:
+- [x] Click on Support-button in the left side menu bar.
+- [x] Enter the serial number of your device. HAP-HomeMatic will create an anonymous file with all necessary information to add this device.
+- [x] After that, please navigate to Github Issues, create an new issue and attach the downloaded file.
+
+**For other issues**, please open a request at [GitHub Issues](https://github.com/thkl/hap-homematic/issues). Please make sure, your problem was not reported previously and is not already fixed.
+
+For missing or outdated **wiki entries**, please also open a request at [GitHub Issues](https://github.com/thkl/hap-homematic/issues).
+
+#### Changelog
+
+#### Debugging mode
+
+#### Download log
 
 ***
 ### Glossary
