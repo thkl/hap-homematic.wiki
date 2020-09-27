@@ -1,1 +1,1 @@
-[_MIT Licence_](https://github.com/thkl/hap-homematic/blob/master/LICENSE) - **HAP-HomeMatic**, an add-on that will bring HomeKit to your CCU. 
+### [Table of Contents](./wiki)
