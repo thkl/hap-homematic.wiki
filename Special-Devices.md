@@ -47,9 +47,6 @@ In the upcoming pop-up
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
 > Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
-### Garage door
-Refer/integrate to https://github.com/thkl/hap-homematic/wiki/Garagentor
-
 ### HTTP Call
 
 In the upcoming pop-up  
@@ -61,4 +58,12 @@ In the upcoming pop-up
 
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
 > Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
+
+### Garage door
+
+This service pulls from multiple CCU devices.
+> Note: Before you move forward, please backup your HAP-HomeMatic configuration. A wrong confi can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
+
+ToDO: Integrate/ translate german wiki page
+
 ***
