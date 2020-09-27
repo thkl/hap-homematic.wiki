@@ -141,5 +141,10 @@ To add and map a device to a room (HAP instance, bridge),
 `HomematicFloorHeatingActuatorAccessory` - tbc
 
 #### Subytypes of devices
-`...`
+* Lightbulb
+* Fan
+* Switch
+* Outlet
+* ...
+> A full list of by HomeKit supported Accessories is maintained on the [iOS Home Accessories website](https://www.apple.com/ios/home/accessories/)
 
