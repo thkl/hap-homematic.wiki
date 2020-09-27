@@ -234,6 +234,7 @@ In the upcoming pop-up
 > Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
 #### Garage door
+Refer/integrate to https://github.com/thkl/hap-homematic/wiki/Garagentor
 
 #### HTTP Call
 
