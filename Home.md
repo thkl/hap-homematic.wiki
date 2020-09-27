@@ -4,7 +4,7 @@
 _Note: If you are searching for a homebridge version, please find there the add-on [`homebridge-homematic`](https://github.com/thkl/homebridge-homem_atic)._
 
 ****
-### Table of contents
+## Table of Contents
 * [Prerequisites](./prerequisites) 
    1. [Issues and not supported devices](./prerequisites#issues-and-not-supported-devices)
 * [Installation](./installation)
