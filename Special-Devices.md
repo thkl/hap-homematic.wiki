@@ -64,6 +64,6 @@ In the upcoming pop-up
 This service pulls from multiple CCU devices.
 > Note: Before you move forward, please backup your HAP-HomeMatic configuration. A wrong confi can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
 
-ToDO: Integrate/ translate german wiki page
+Preliminary installation guide, please find [here](https://github.com/thkl/hap-homematic/wiki/Garagentor) in german language.
 
 ***
