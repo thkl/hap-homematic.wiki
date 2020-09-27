@@ -37,7 +37,6 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [Changelog](./internals#Changelog)
    1. [Debugging mode](./internals#debugging-mode)
    1. [Download log](./internals#download-log)
-   1. [HTTP Call](./internals#http-call)
 * [Glossary](./glossary)
    1. [Services](./glossary#services)
    1. [Subytypes of devices](./glossary#subytypes-of-devices)
