@@ -238,7 +238,17 @@ Refer/integrate to https://github.com/thkl/hap-homematic/wiki/Garagentor
 
 #### HTTP Call
 
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_HTTP-get_rev0.PNG" alt="HTTP GET CALL" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select a `Service` *HomeMaticSPKeyAccessory* from the drop-down field,
+- [x] enter the correct  `URL` for the HTTP request   
+> Note: Currently, only the HTTP-GET method is supported. More to come.
+
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 ***
+
 ### Internals
 
 ***
