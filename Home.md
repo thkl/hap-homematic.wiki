@@ -23,7 +23,9 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Programs](#programs)
 * [Special devices](#special-devices)
 * [Internals](#internals)
-* [HomeKit Services Glossary](#homekit-services-glossary)
+* [Glossary](#glossary)
+   1. [Services](#services)
+   1. [Subytypes of devices](#subytypes-of-devices)
 
 ***
 ### Prerequisites
@@ -107,6 +109,18 @@ we need to enable, that devices within a instance will be published to Homekit.
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_publish-settings_rev0.PNG" alt="Publish settings" width="900"/>
 
 #### Mapping devices to instances
+
+To add and map a device to a room (HAP instance, bridge), 
+- [x] choose `Devices` in the left menubar and click on the `New`-button on the right bottom,
+> Try to choose a self-speaking name. There is no need to indicate the room in the device name, as it will combine within iOS by HomeKit itself.
+- [x] change the device name to be appeared in HomeKit in the field `HomeKit Device name`,
+- [x] assign a [`Service`](#services) from the context-sensitive drop-down field (please find the description of a `Service` below the selection),
+- [x] select a [`Subytype of device`](#subytypes-of-devices) from the context-sensitive drop-down field (if applicable, only appears, when more than 1 possibility is existing),
+- [x] and last but not least, map to the room (`HAP-instance`) whereas it should appear in iOS and press `Finish`.   
+> A few seconds later, the device should appear in the respective room within you iOS app. Congratulations :thumbsup:  
+- [x] Repeat this steps for each device in a room you want to use within your HomeKit app. 
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_devices0_rev0.PNG" alt="Device  adding" width="900"/>
+
 ...
 
 ***
@@ -115,12 +129,17 @@ we need to enable, that devices within a instance will be published to Homekit.
 ### Programs
 ### Special devices
 ### Internals
-### HomeKit Services Glossary
+
+***
+### Glossary
+#### Services
 `HomeMaticWindowsAccessory` - This service provides a window device in HomeKit based on a CCU contact.   
 `HomeMaticPushTheButtonAccessory` - This service provides a switch HomeKit which will press the assigned key at your CCU.   
 `HomeMaticKeyAccessory` - This service provides a programmable switch in HomeKit based on a CCU KEY.   
 `HomematicDoorAccessory` - This service provides a door based on a CCU contact in HomeKit.   
 `HomematicContactSensorAccessory` - This service provides a contact in HomeKit.   
 `HomematicFloorHeatingActuatorAccessory` - tbc
+
+#### Subytypes of devices
 `...`
 
