@@ -36,8 +36,7 @@ In the upcoming pop-up
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
 > Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button
 ### Multi Channel Virtual Key
-As in HomeKit no button to trigger events is existing, HAP-HomeMatic provides as a workaround a switch, which automatically turns off.
-The *Key* functionality provides the possibility to trigger an event in HomeKit coming from the CCU. 
+The *Key* functionality provides the possibility to trigger an event in HomeKit coming from a Button connected to your CCU. 
 
 In the upcoming pop-up  
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_multi-channel-key_rev0.PNG" alt="Multichannel Key" width="500"/>
