@@ -138,7 +138,7 @@ In the upcoming pop-up
 - [x] change the variable name to be appeared in HomeKit in the field `HomeKit Name`,
 > Try to choose a self-speaking name. There is no need to indicate the room in the device name, as it will combine within iOS by HomeKit itself.
 - [x] assign a [`Service`](#services) from the context-sensitive drop-down field (please find the description of a `Service` below the selection),
-- [x] assign a `Instance` from the context-sensitive drop-down field (to map to the correct room in HomeKit,
+- [x] assign a `Instance` from the drop-down field to map to the correct room in HomeKit,
 - [x] select a [`Subytype of device`](#subytypes-of-devices) from the context-sensitive drop-down field (if applicable, only appears, when more than 1 possibility is existing)   
 
 #### Variable requery time
@@ -157,10 +157,18 @@ This key will be monitored by HAP. So HAP is able to detect when its time to rel
 The program to manage all this is build by HAP_HomeMatic automatically.  
 To validate in your CCU.WebUI, you will find afterwards a program called _\_hap\_autotrigger\__.
 
-
 ***
-...More to come...under construction...
+
 ### Programs
+To add and map a `program` to a room (HAP instance, bridge), 
+- [x] choose `Programs` in the left menubar and click on the `New`-button on the right bottom.   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-Programs_rev0.PNG" alt="Programss" width="500"/>   
+
+In the upcoming pop-up   
+- [x] change the `HomeKit name` to be appeared in HomeKit in the field `HomeKit Name`.
+> As always, try to choose a self-speaking name. There is no need to indicate the room in the device name, as it will combine within iOS by HomeKit itself.
+- [x] Assign a `Instance` from the drop-down field, to map to the correct room in HomeKit.
+
 ***
 ### Special devices
 ***
