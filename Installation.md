@@ -1,5 +1,4 @@
 ### Installation
-
 Download the hap-homematicXXXXX.tar.gz file from [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
 
 #### CCU-firewall
@@ -8,5 +7,21 @@ Download the hap-homematicXXXXX.tar.gz file from [`latest release`](https://gith
 * 9875 -> RPC event server
 * 9876 -> RPC event server CuxD (optional)
 * 9877..n HAP Instance 0 .. n
+
+#### Getting started
+- [x] With a click on the new `HomeKit-Button `in your CCU-systempreferences, who will be redirected to the HAP-Homematic-Config-Web-UI.   
+- [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
+
+_Once you have entered the site, an assistant will welcome you._ :thumbsup:
+
+#### HTTPS and CCU-User-Management
+Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**, a first step should be:
+> * Usage of **HTTPS**-version of your CCU-WebUI-page: Enable `HTTPS` also for the HAP-HomeMatic configuration page.                                  
+ HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
+> *  Usage of **CCU-user-management** as an optional **AUTHENTIFICATION** for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.
+> * <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
+
+- [x] With a click on the new `HomeKit-Button `in your CCU-systempreferences, who will be redirected to the HAP-Homematic-Config-Web-UI.   
+- [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
 
 ***
