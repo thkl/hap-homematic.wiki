@@ -211,8 +211,27 @@ But a history is only available if u are using the Eve app as a HomeKit controll
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/wiki_ccu_corethermo_homekit.jpeg" alt="CCU Temp iOS example" width="500"/>
 
 #### Multi channel push button
+As in HomeKit no button to trigger events is existing, HAP-HomeMatic provides as a workaround a switch, which automatically turns off.
+The *Push button* functionality provides the possibility to trigger an event in CCU coming from HomeKit.
 
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_multi-channel-push_rev0.PNG" alt="Multichannel Push button" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select a `Service` *HomeMaticSPMultiChannelPushButtonAccessory* from the drop-down field,
+- [x] select to the correct CCU device by choosing the `Adress of the Key Channel` from the drop-down menu and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button
 #### Multi Channel Virtual Key
+As in HomeKit no button to trigger events is existing, HAP-HomeMatic provides as a workaround a switch, which automatically turns off.
+The *Key* functionality provides the possibility to trigger an event in HomeKit coming from the CCU. 
+
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_multi-channel-key_rev0.PNG" alt="Multichannel Key" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select a `Service` *HomeMaticSPMultiChannelKeyAccessory* from the drop-down field,
+- [x] select to the correct CCU device by choosing the `Adress of the Key Channel` from the drop-down menu and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
 #### Garage door
 
