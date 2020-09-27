@@ -5,7 +5,7 @@
 ### Table of contents
 * [Prerequisites](./prerequisites) 
 * [Installation](./installation)
-* [Room concept | HAP Instances](#room-concept)
+* [Room concept | HAP Instances](./instances)
 * [Devices](#devices)
 * [Variables](#variables)
 * [Programs](#programs)
