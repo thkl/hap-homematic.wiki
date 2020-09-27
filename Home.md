@@ -26,8 +26,11 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Programs](#programs)
 * [Special devices](#special-devices)
    1. [CCU Duty Cycle](#ccu-duty-cycle)
-   1. ...
-   1. ...
+   1. [CCU Temperature](#ccu-temperature)
+   1. [Multi channel push button](#multi-channel-push-button)
+   1. [Multi Channel Virtual Key](#multi-channel-virtual-key)
+   1. [Garage door](#garage-door)
+   1. [HTTP Call](#http-call)
 * [Internals](#internals)
 * [Glossary](#glossary)
    1. [Services](#services)
@@ -186,8 +189,15 @@ In the upcoming pop-up
 - [x] Select a `Service` *HomeMaticSPCCUDutyCycleAccessory* from the drop-down field and
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.
 
+#### CCU Temperature
 
+#### Multi channel push button
 
+#### Multi Channel Virtual Key
+
+#### Garage door
+
+#### HTTP Call
 
 ***
 ### Internals
