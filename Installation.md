@@ -1,20 +1,20 @@
-### Installation
+## Installation
 Download the hap-homematicXXXXX.tar.gz file from [`latest release`](https://github.com/thkl/hap-homematic/releases/latest) of HAP-HomeMatic and install it via system preferences in the HomeMatic/ Rasperymatic-WebUI. The add-on will install all other needed software dependencies and you will have a HomeKit button in your system preference page after a restart of the CCU. This may take a few minutes.
 
-#### CCU-firewall
+### CCU-firewall
 > Please ensure, that your CCU-firewall allows/does not block the usage of the following needed ports:
 * 9874 -> Config WebUI
 * 9875 -> RPC event server
 * 9876 -> RPC event server CuxD (optional)
 * 9877..n HAP Instance 0 .. n
 
-#### Getting started
+### Getting started
 - [x] With a click on the new `HomeKit-Button `in your CCU-systempreferences, who will be redirected to the HAP-Homematic-Config-Web-UI.   
 - [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
 
 _Once you have entered the site, an assistant will welcome you._ :thumbsup:
 
-#### HTTPS and CCU-User-Management
+### HTTPS and CCU-User-Management
 Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**, a first step should be:
 > * Usage of **HTTPS**-version of your CCU-WebUI-page: Enable `HTTPS` also for the HAP-HomeMatic configuration page.                                  
  HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
