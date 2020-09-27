@@ -23,6 +23,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [Variable requery time](#variable-requery-time)
    1. [Factor](#factor)
    1. [Trigger](#trigger)
+   1. [Presence detector](#presence-detector)
 * [Programs](#programs)
 * [Special devices](#special-devices)
    1. [CCU Duty Cycle](#ccu-duty-cycle)
@@ -134,7 +135,6 @@ To add and map a device to a room (HAP instance, bridge),
 > Note: You can change the settings per device at any time, when you press the `Edit`-button beside each device in the list.
 ***
 ### Variables
-
 To add and map a CCU variable to a room (HAP instance, bridge), 
 - [x] choose `Variables` in the left menubar and click on the `New`-button on the right bottom.   
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Variables_rev0.PNG" alt="Variables" width="500"/>   
@@ -162,8 +162,12 @@ This key will be monitored by HAP. So HAP is able to detect when its time to rel
 - [x] and check-mark `Create/Update the CCU helper program.`   
 
 The program to manage all this is build by HAP_HomeMatic automatically.  
-To validate in your CCU.WebUI, you will find afterwards a program called _\_hap\_autotrigger\__.
+To validate in your CCU.WebUI, you will find afterwards a program called _\_hap\_autotrigger\__.   
 
+#### Presence detector
+One good example of an variable could be *presence* (german: *Anwesenheit*). Some people are using for the detection the CCU Addon "[HM-pdetect](https://homematic-forum.de/forum/viewtopic.php?f=18&t=23907)" in combination with a FritzBox.   
+Another popular possibility is the iOS-app PocketControl, which sets also a CCU variable with Geofencing support.   
+> Nevertheless details of how to set a presence variable within the CCU is part of the different respective solutions. Within HAP-HomeMatic, any kind of a CCU variable could be used to connect to HomeKit, as described above.
 ***
 
 ### Programs
