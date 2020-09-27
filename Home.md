@@ -1,4 +1,4 @@
-_-under construction-_
+_-under construction_
 
 <h1 style="display:inline"><img src="https://github.com/thkl/hap-homematic/blob/master/doc/HAP-HomeMatic_LogoBlue.png" style="float:left;"> HAP-HomeMatic - WIKI</h1>
 
@@ -128,7 +128,10 @@ To add and map a device to a room (HAP instance, bridge),
 - [x] assign a [`Service`](#services) from the context-sensitive drop-down field (please find the description of a `Service` below the selection),
 - [x] select a [`Subytype of device`](#subytypes-of-devices) from the context-sensitive drop-down field (if applicable, only appears, when more than 1 possibility is existing),
 - [x] and last but not least, map to the room (`HAP-instance`) whereas it should appear in iOS and press `Finish`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button.   
+
 > A few seconds later, the device should appear in the respective room within you iOS app. Congratulations :thumbsup:  
+
 - [x] Repeat this steps for each device in a room you want to use within your HomeKit app. 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_devices0_rev0.PNG" alt="Device  adding" width="900"/>   
 
@@ -192,7 +195,8 @@ In the upcoming pop-up
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_DC_rev0.PNG" alt="Duty Cycle" width="500"/>
 - [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *Duty Cycle CCU*,
 - [x] Select a `Service` *HomeMaticSPCCUDutyCycleAccessory* from the drop-down field and
-- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button.
 
 #### CCU Temperature
 In the upcoming pop-up  
