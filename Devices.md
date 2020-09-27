@@ -1,14 +1,14 @@
-### Devices
+## Devices
 
 After we have integrated all for the moment needed instances with rooms through bridges to the HomeKit-app,
 we need to enable, that devices within a instance will be published to Homekit.
 
-#### Publishing settings
+### Publishing settings
 > Note: This can be also done later, clause-by-clause. It should not be done before the bridge is linked to HomeKit, otherwise each device needs to be mapped within HomeKit manually.
 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_publish-settings_rev0.PNG" alt="Publish settings" width="900"/>
 
-#### Mapping devices to instances
+### Mapping devices to instances
 
 To add and map a device to a room (HAP instance, bridge), 
 - [x] choose `Devices` in the left menubar and click on the `New`-button on the right bottom,
