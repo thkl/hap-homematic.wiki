@@ -182,8 +182,11 @@ In the following, you will find a non-exhausting list of different examples of n
 #### CCU Duty Cycle
 In the upcoming pop-up  
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_DC_rev0.PNG" alt="Duty Cycle" width="500"/>
-- [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *Duty Cycle CCU*.
-- [x] Assign a `Instance` from the drop-down field, to map to the correct room in HomeKit.
+- [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *Duty Cycle CCU*,
+- [x] Select a `Service` *HomeMaticSPCCUDutyCycleAccessory* from the drop-down field and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.
+
+
 
 
 ***
