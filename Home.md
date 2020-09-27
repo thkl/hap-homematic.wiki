@@ -34,7 +34,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Internals](./internals)
    1. [Settings](./internals#Settings)
    1. [Support](./internals#support)
-   1. [Changelog](./internalsChangelog)
+   1. [Changelog](./internals#Changelog)
    1. [Debugging mode](./internals#debugging-mode)
    1. [Download log](./internals#download-log)
    1. [HTTP Call](./internals#http-call)
