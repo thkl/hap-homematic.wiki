@@ -25,6 +25,9 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [Trigger](#trigger)
 * [Programs](#programs)
 * [Special devices](#special-devices)
+   1. [CCU Duty Cycle](#ccu-duty-cycle)
+   1. ...
+   1. ...
 * [Internals](#internals)
 * [Glossary](#glossary)
    1. [Services](#services)
@@ -171,6 +174,18 @@ In the upcoming pop-up
 
 ***
 ### Special devices
+To add and map a `special device` to a room (HAP instance, bridge), 
+- [x] choose `Special devices` in the left menubar and click on the `New`-button on the right bottom.
+
+In the following, you will find a non-exhausting list of different examples of next steps to configure `special devices`:
+
+#### CCU Duty Cycle
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_DC_rev0.PNG" alt="Duty Cycle" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *Duty Cycle CCU*.
+- [x] Assign a `Instance` from the drop-down field, to map to the correct room in HomeKit.
+
+
 ***
 ### Internals
 
