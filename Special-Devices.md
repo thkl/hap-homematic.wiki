@@ -1,0 +1,64 @@
+## Special devices
+To add and map a `special device` to a room (HAP instance, bridge), 
+- [x] choose `Special devices` in the left menubar and click on the `New`-button on the right bottom.
+
+In the following, you will find a non-exhausting list of different examples of next steps to configure `special devices`:
+
+### CCU Duty Cycle
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_DC_rev0.PNG" alt="Duty Cycle" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *Duty Cycle CCU*,
+- [x] Select a `Service` *HomeMaticSPCCUDutyCycleAccessory* from the drop-down field and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button.
+
+### CCU Temperature
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_CCU-temp_rev0.PNG" alt="CCU Temp" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *CCU Core*,
+- [x] Select a `Service` *HomeMaticSPCCUTempAccessory* from the drop-down field and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.
+
+### FakeGato History
+All generated Homekit devices will support *FakeGato history* (if there is a history option in Eve). 
+But a history is only available if u are using the Eve app as a HomeKit controller. While using Eve, the configured [CCU Temperature)[#ccu-temperature) enables the following few as ab example:    
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/wiki_ccu_corethermo_homekit.jpeg" alt="CCU Temp iOS example" width="500"/>
+
+### Multi channel push button
+As in HomeKit no button to trigger events is existing, HAP-HomeMatic provides as a workaround a switch, which automatically turns off.
+The *Push button* functionality provides the possibility to trigger an event in CCU coming from HomeKit.
+
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_multi-channel-push_rev0.PNG" alt="Multichannel Push button" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select a `Service` *HomeMaticSPMultiChannelPushButtonAccessory* from the drop-down field,
+- [x] select to the correct CCU device by choosing the `Adress of the Key Channel` from the drop-down menu and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button
+### Multi Channel Virtual Key
+As in HomeKit no button to trigger events is existing, HAP-HomeMatic provides as a workaround a switch, which automatically turns off.
+The *Key* functionality provides the possibility to trigger an event in HomeKit coming from the CCU. 
+
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_multi-channel-key_rev0.PNG" alt="Multichannel Key" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select a `Service` *HomeMaticSPMultiChannelKeyAccessory* from the drop-down field,
+- [x] select to the correct CCU device by choosing the `Adress of the Key Channel` from the drop-down menu and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
+
+### Garage door
+Refer/integrate to https://github.com/thkl/hap-homematic/wiki/Garagentor
+
+### HTTP Call
+
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_HTTP-get_rev0.PNG" alt="HTTP GET CALL" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select the `Service` *HomeMaticSPKeyAccessory* from the drop-down field,
+- [x] enter the correct  `URL` for the HTTP request, where you want to pull data from,  
+> Note: Currently, only the HTTP-GET method is supported. More to come.
+
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
+> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
+***
