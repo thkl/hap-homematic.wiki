@@ -149,13 +149,13 @@ A `Factor` can be defined as well, as e.g. Eve wants kwH. The value of your vari
 Due to the fact, that your ccu will not sent a message to hap when a variable will change its value, we have to build a helper.
 HAP will use a virtual key from your CCU for that helper.
 This key will be monitored by HAP. So HAP is able to detect when its time to reload the variables.   
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Variables3_rev0.PNG" alt="Variables trigger" width="500"/>   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Variables3_rev0.PNG" alt="Variables trigger" width="900"/>   
 
 - [x] Select a Virtual Key from CCU in the drop-down field, which is dedicated only for HAP-HomeMatic,
 - [x] and check-mark `Create/Update the CCU helper program.`   
 
 The program to manage all this is build by HAP_HomeMatic automatically.  
-To validate in your CCU.WebUI, you will find afterwards a program called __hap_autotrigger__.
+To validate in your CCU.WebUI, you will find afterwards a program called _\_hap\_autotrigger\__.
 
 
 ***
