@@ -27,6 +27,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Special devices](#special-devices)
    1. [CCU Duty Cycle](#ccu-duty-cycle)
    1. [CCU Temperature](#ccu-temperature)
+   1. [FakeGato History](#fakegato-history)
    1. [Multi channel push button](#multi-channel-push-button)
    1. [Multi Channel Virtual Key](#multi-channel-virtual-key)
    1. [Garage door](#garage-door)
@@ -190,6 +191,16 @@ In the upcoming pop-up
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.
 
 #### CCU Temperature
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_special-devices_CCU-temp_rev0.PNG" alt="CCU Temp" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *CCU Core*,
+- [x] Select a `Service` *HomeMaticSPCCUTempAccessory* from the drop-down field and
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.
+
+#### FakeGato History
+All generated Homekit devices will support *FakeGato history* (if there is a history option in Eve). 
+But a history is only available if u are using the Eve app as a HomeKit controller. While using Eve, the configured [CCU Temperature)[#ccu-temperature) enables the following few as ab example:    
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/wiki_ccu_corethermo_homekit.jpeg" alt="CCU Temp iOS example" width="500"/>
 
 #### Multi channel push button
 
