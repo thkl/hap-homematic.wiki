@@ -53,7 +53,7 @@ In the upcoming pop-up
 - [x] change the `HomeKit Device name` to be appeared in HomeKit,
 - [x] select the `Service` *HomeMaticSPKeyAccessory* from the drop-down field,
 - [x] enter the correct  `URL` for the HTTP request, where you want to pull data from,  
-> Note: Currently, only the HTTP-GET method is supported. More to come.
+> Note: The HTTP-request methods is GET, POST, PUT and DELETE are supported.
 
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
 > Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
