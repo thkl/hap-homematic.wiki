@@ -65,4 +65,9 @@ This service pulls from multiple CCU devices.
 
 Preliminary installation guide, please find [here](https://github.com/thkl/hap-homematic/wiki/Garagentor) in german language.
 
+#### Garage door opener with HMIP-SAM und HMIP-WGC
+
+The following example shows a working garage door opener solution for the acceleration sensor HMIP-SAM in combination with the garage door controller HmIP-WGC:
+
+...
 ***
