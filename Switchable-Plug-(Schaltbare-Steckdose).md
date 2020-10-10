@@ -8,7 +8,8 @@ If a new [HomeKit Instance](https://github.com/thkl/hap-homematic/wiki/Instanzen
 
 With the three steps above allows a manual on/off of the outlet.
 If energy power / consumption should be logged in Eve, the channel 6 needs to be configured accordingly. 
-! If only energy logging is needed, but not a manual on/off, you only need to configure channel 6, not channel 3
+! If only energy logging is needed, but not a manual on/off, you only need to configure channel 6, not channel 3.
+(screenshot)
 
 ## Post-Work
-For a new HomeKit instance, device must be published via "HomeKit Instances / Settings".
+If a new HomeKit instance has been created, it must be published via "HomeKit Instances / Settings".
