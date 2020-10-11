@@ -4,8 +4,8 @@ The garage door service retrieves information from several CCU devices. Thus, a 
 [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
 
 ## Configuration
-If applicable, please create a new [HomeKit Instance](https://github.com/thkl/hap-homematic/wiki/Instanzen)for your garage door and enable the publication (HomeKit Instances / Settings) in order to see the garage door later in the Apple Home or Eve App.<br>
-![](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img3.png)
+If applicable, please create a new [HomeKit Instance](https://github.com/thkl/hap-homematic/wiki/Instanzen) for your garage door and enable the publication (HomeKit Instances / Settings) in order to see the garage door later in the Apple Home or Eve App.<br>
+![](https://github.com/thkl/hap-homematic/blob/doc/wiki/garage_en/img3.png)
 <br>
 
 A table of existing parameters [Parameterliste](https://github.com/thkl/homebridge-homematic/wiki/Garagentor) helps for the configuration. 
