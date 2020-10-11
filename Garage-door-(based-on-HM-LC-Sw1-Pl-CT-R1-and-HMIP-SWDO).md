@@ -1,5 +1,5 @@
 The garage door service retrieves information from several CCU devices. Thus, a garage door is created as "Special device".
-![](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img3.png)
+![](https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img4.png)
 **Warning: Please create a backup first. A wrong configuration might lead to a corrupt overall setup of your HAP!**
 [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
 
