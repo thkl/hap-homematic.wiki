@@ -58,6 +58,17 @@ In the upcoming pop-up
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
 > Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
+### KeyMatic door
+
+In the upcoming pop-up  
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_keymatic_rev0.PNG" alt="Keymatic" width="500"/>
+- [x] change the `HomeKit Device name` to be appeared in HomeKit,
+- [x] select the `Service` *HomeMaticKeyMaticAccessory* from the drop-down field,
+- [x] enter the correct  `Unlock Modus` for your expected behavior of the KeyMatic  
+> Note: You can choose to either unlock or open the door.
+- [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.  
+> Remark: This device is available from version 0.55 onwards.
+
 ### Garage door
 
 This service pulls from multiple CCU devices.
