@@ -11,7 +11,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [CCU-firewall](./installation#ccu-firewall)
    1. [Getting started](./installation#getting-started)
    1. [HTTPS and CCU-User-Management](./installation#https-and-ccu-user-management)
-   1. [Add-on Updates](./installation#add-on-updates)
+   1. [Updates](./installation#updates)
 * [Room concept](./instances)
    1. [Creating HAP instances for each room](./instances#creating-hap-instances-for-each-room)
    1. [Adding HAP instance in HomeKit as a bridge](./instances#adding-hap-instance-in-homekit-as-a-bridge)
