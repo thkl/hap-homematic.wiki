@@ -33,8 +33,10 @@ If the `ON_Time` is set > 0 (in seconds), the entered value will be sent to the 
 
 > Note: `ON_Time` will only be set, if the light is initially turned on (or the dimmed from 0 to x. If the dimmer is brightness is changed again afterwards, `ON_Time` has no effect anymore.
 
-####Latching relay
+#### Latching relay
 
 The `ON_Time` functionality can also be used as latching delay by setting the value to 1 (sec) virtual push button in HomeMatic, which is linked e.g. to a HMIP-PCBS & HMIP-PCBS2. More to come...
 
+### Apple TV
+Please be aware, that Apple TV OS in opposite to iOS and MacOS shows only scenes from favorites, not devices, more information find [here.](https://support.apple.com/de-de/guide/tv/atvb5f549664/14.0/tvos/14.0)
 ***
