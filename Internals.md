@@ -27,6 +27,16 @@ If you want to **add a devices** you own, which is currently not supported, u ma
 
 For missing or outdated **wiki entries**, please also open a request at [GitHub Issues](https://github.com/thkl/hap-homematic/issues).
 
+### Backup
+
+A backup and restore functionality can be used by simple clicking the `Backup` button and choose between backup or restore.
+> Note: It is strongly recommended to regularly backup your configuration (after a change or update), as your configuration is not saved within the standard CCU/ Rasperrymatic backup (only the pure add-on).
+
+### CCU Cache Refresh
+
+If new devices are added to the CCU, the device will appear only with its HomeMatic denotation, e.g. HM-LC-Sw4-PCB.
+To show the correct name also in HAP-HomeMatic, please push also the `CCU Cache Refresh`-button on the menu on the left side in HAP-HomeMatic afterwards.
+
 ### Changelog
 
 ### Debugging mode
