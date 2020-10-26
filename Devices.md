@@ -25,4 +25,16 @@ To add and map a device to a room (HAP instance, bridge),
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HAP_devices0_rev0.PNG" alt="Device  adding" width="900"/>   
 
 > Note: You can change the settings per device at any time, when you press the `Edit`-button beside each device in the list.
+
+### Special mod for switches and dimmers
+
+From revision 0.55 onwards, it will be possible to configure a turn-on time `ON_Time`.
+If the `ON_Time` is set > 0 (in seconds), the entered value will be sent to the device before the device will get the switch-on commando and powered off after the time choosen.
+
+> Note: `ON_Time` will only be set, if the light is initially turned on (or the dimmed from 0 to x. If the dimmer is brightness is changed again afterwards, `ON_Time` has no effect anymore.
+
+####Latching relay
+
+The `ON_Time` functionality can also be used as latching delay by setting the value to 1 (sec) virtual push button in HomeMatic, which is linked e.g. to a HMIP-PCBS & HMIP-PCBS2. More to come...
+
 ***
