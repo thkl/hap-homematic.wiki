@@ -24,7 +24,7 @@ Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**,
 - [x] With a click on the new `HomeKit-Button `in your CCU-systempreferences, who will be redirected to the HAP-Homematic-Config-Web-UI.   
 - [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
 
-### Add-on Updates
+### Updates
 
 New available functionalities/ updates will appear within the add-on in the upper right amber/yellow box above the device list, once available. 
 Just click to update.
