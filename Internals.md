@@ -39,8 +39,18 @@ To show the correct name also in HAP-HomeMatic, please push also the `CCU Cache 
 
 ### Changelog
 
+Does what is expected.
+
 ### Debugging mode
+
+Turns on/ off the debug mode.
 
 ### Download log
 
+Direct download-link the Hap-HomeMatic log file `hap-homematic-log.txt`. 
+> Note: If you prefer to find the file by using SSH or CuXD on your CCU, the file can be found in `/var/log/hap-homematic.log`.
+
+### Restart HAP-HomeMatic
+
+Restarts the add-on instance int the CCU. Optionally it is possible to enable the debug modus at the same time for the restart.
 ***
