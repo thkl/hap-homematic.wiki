@@ -25,9 +25,10 @@ Nevertheless, if you are you are using **HTTPS** and/or **CCU-User-Management**,
 - [x] If you prefer to enter manually, try `http://IP-of-homematic-raspi:9874/`.
 
 ### Add-on Updates
-Even if the HAP-HomeMatic add-on shows a new available version within the CCU/ Rasperrymatic, there is no need to update, as this affects normally the installer for the CCU.
 
-New available functionalities/ updates will appear within the add-on in the upper right amber/yellow box above the device list, if available. 
+New available functionalities/ updates will appear within the add-on in the upper right amber/yellow box above the device list, once available. 
 Just click to update.
+
+>Note: Even if the HAP-HomeMatic add-on shows a new available version within the CCU/ Rasperrymatic, there is no need to update, as this affects normally the installer for the CCU. Why, please look [here](https://github.com/thkl/hap-homematic/wiki/prerequisites).
 
 ***
