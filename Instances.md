@@ -27,6 +27,10 @@ Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance availabl
 
 - [x] Please enter under 5. the PIN given from your HomeKit-Instances list.    
 
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>   
+
+
+> Note: From revision 0.55 onwards, a QR-code for easier adding to HomeKit will be provided. The link to the supercode can be accessed by clicking on the link in the list.   
+> <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_QR-code_rev0.png" alt="QR code" width="300"/>
 
 ***
