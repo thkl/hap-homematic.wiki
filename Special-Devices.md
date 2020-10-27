@@ -10,7 +10,7 @@ In the upcoming pop-up
 - [x] change the `HomeKit Device name` to be appeared in HomeKit, e.g. *Duty Cycle CCU*,
 - [x] Select a `Service` *HomeMaticSPCCUDutyCycleAccessory* from the drop-down field and
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
-> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button.
+> ℹ️ It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button.
 
 ### CCU Temperature
 In the upcoming pop-up  
@@ -34,7 +34,7 @@ In the upcoming pop-up
 - [x] select a `Service` *HomeMaticSPMultiChannelPushButtonAccessory* from the drop-down field,
 - [x] select to the correct CCU device by choosing the `Adress of the Key Channel` from the drop-down menu and
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
-> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button
+> ℹ️ It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button
 ### Multi Channel Virtual Key
 The *Key* functionality provides the possibility to trigger an event in HomeKit coming from a Button connected to your CCU. 
 
@@ -44,7 +44,7 @@ In the upcoming pop-up
 - [x] select a `Service` *HomeMaticSPMultiChannelKeyAccessory* from the drop-down field,
 - [x] select to the correct CCU device by choosing the `Adress of the Key Channel` from the drop-down menu and
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
-> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
+> ℹ️ It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
 ### HTTP Call
 
@@ -53,10 +53,10 @@ In the upcoming pop-up
 - [x] change the `HomeKit Device name` to be appeared in HomeKit,
 - [x] select the `Service` *HomeMaticSPKeyAccessory* from the drop-down field,
 - [x] enter the correct  `URL` for the HTTP request, where you want to pull data from,  
-> Note: The HTTP-request methods is GET, POST, PUT and DELETE are supported.
+> ✔️ The HTTP-request methods `GET`, `POST`, `PUT` and `DELETE` are supported.
 
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
-> Note: It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
+> ℹ️ It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
 ### KeyMatic door
 
@@ -65,20 +65,18 @@ In the upcoming pop-up
 - [x] change the `HomeKit Device name` to be appeared in HomeKit,
 - [x] select the `Service` *HomeMaticKeyMaticAccessory* from the drop-down field,
 - [x] enter the correct  `Unlock Modus` for your expected behavior of the KeyMatic  
-> Note: You can choose to either unlock or open the door.
+> ℹ️ You can choose to either unlock or open the door.
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.  
-> Remark: This device is available from version 0.55 onwards.
+> // This device is available from version 0.55 onwards.
 
 ### Garage door
 
 This service pulls from multiple CCU devices.
-> Note: Before you move forward, please backup your HAP-HomeMatic configuration. A wrong confi can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
+> ⚠️ Before you move forward, please backup your HAP-HomeMatic configuration. A wrong configuration can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
 
 A detailed installation guide, please find [here](https://github.com/thkl/hap-homematic/wiki/Garage-door-(based-on-HM-LC-Sw1-Pl-CT-R1-and-HMIP-SWDO)).
 
 #### Garage door opener with HMIP-SAM und HMIP-WGC
 
-The following example shows a working garage door opener solution for the acceleration sensor HMIP-SAM in combination with the garage door controller HmIP-WGC:
-
-...
+The following example shows a working garage door opener solution for the acceleration sensor HMIP-SAM in combination with the garage door controller HmIP-WGC: 🚧 
 ***
