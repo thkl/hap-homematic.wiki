@@ -1,3 +1,12 @@
+<table>
+<tr>
+    <td> <a href="#room-concept">Room concept</a></td>
+  <td> <a href="#creating-hap-instances-for-each-room">Creating HAP instances for each room</a></td>
+  <td><a href="#adding-hap-instance-in-homekit-as-a-bridge">Adding HAP instance in HomeKit as a bridge </a></td>
+</tr>
+</table>   
+
+***
 ## Room concept
 HAP, the Homekit Accessory Protocol, does not know a room concept. 
 So when you add one or more devices to a bridge the will appear at the same room as the bridge in your HomeKit client application. Thereof the user experience will be very confused, once you have more than a few devices, you want to integrate.   
