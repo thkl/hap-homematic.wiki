@@ -1,3 +1,15 @@
+<table>
+<tr>
+    <td> <a href="#devices">Devices</a></td>
+  <td> <a href="#publishing-settings">Publishing settings</a></td>
+  <td><a href="#mapping-devices-to-instances">Mapping devices to instances</a></td>
+  <td><a href="#turn-on-time">Turn-on time</a></td>
+  <td><a href="#latching-relay">latching-relay</a></td>
+  <td><a href="#apple-tv">Apple TV</a></td>
+</tr>
+</table>   
+
+
 ## Devices
 
 After we have integrated all for the moment needed instances with rooms through bridges to the HomeKit-app,
