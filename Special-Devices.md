@@ -5,6 +5,8 @@
   <td><a href="#ccu-temperature">CCU Temperature</a></td>
   <td><a href="#fakegato-history">FakeGato History</a></td>
   <td><a href="#multi-channel-push-button">Multi channel push button</a></td>
+</tr>
+<tr>
   <td><a href="#multi-channel-virtual-key">Multi Channel Virtual Key</a></td>
   <td><a href="#http-call">HTTP Call</a></td>
   <td><a href="#keymatic-door">KeyMatic door</a></td>
