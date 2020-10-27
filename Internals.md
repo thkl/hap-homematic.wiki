@@ -13,7 +13,7 @@
 
 #### Eve History
 - [x] Use `Disable Eve History`, if you do not use the Eve-app in iOS.   
-> Note: Please have also a look at [FakeGato History](#fakegato-history), if you use Eve history respective FakeGato.
+> :information_source: Please have also a look at [FakeGato History](#fakegato-history), if you use Eve history respective FakeGato.
 
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
 
@@ -30,7 +30,7 @@ For missing or outdated **wiki entries**, please also open a request at [GitHub 
 ### Backup
 
 A backup and restore functionality can be used by simple clicking the `Backup` button and choose between backup or restore.
-> Note: It is strongly recommended to regularly backup your configuration (after a change or update), as your configuration is not saved within the standard CCU/ Rasperrymatic backup (only the pure add-on).
+> :warning: It is strongly recommended to regularly backup your configuration (after a change and before/after  a CCU or add-on update), as your configuration is not saved within the standard CCU/ Rasperrymatic backup (only the pure add-on).
 
 ### CCU Cache Refresh
 
@@ -48,7 +48,7 @@ Turns on/ off the debug mode.
 ### Download log
 
 Direct download-link the Hap-HomeMatic log file `hap-homematic-log.txt`. 
-> Note: If you prefer to find the file by using SSH or CuXD on your CCU, the file can be found in `/var/log/hap-homematic.log`.
+> :information_source: If you prefer to find the file by using SSH or CuXD on your CCU, the file can be found in :file_folder:  `/var/log/hap-homematic.log`.
 
 ### Restart HAP-HomeMatic
 
