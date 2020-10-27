@@ -7,7 +7,7 @@ In the next steps we will creating instances in HAP-HomeMatic, link each of them
 
 ## Creating HAP instances for each room
 - [x] During the installation wizzard you may add a instance for each of your rooms, add these instances to HomeKit and put them into rooms. 
-> From this time on adding a new device to an instance will place this device into the same room as your HAP instance (so called Bridge within HomeKit).
+> :information_source: From this time on adding a new device to an instance will place this device into the same room as your HAP instance (so called Bridge within HomeKit).
 
 To add an HAP instance, 
 - [x] choose `Edit HomeKit instance` in the left menubar and click on the `New`-button on the right bottom,
@@ -30,7 +30,7 @@ Our new room "Flur/floor" is now within HAP-HomeMatic as a HAP instance availabl
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_iOS-bridge2_rev0.PNG" alt="Bridge steps4-6" width="900"/>   
 
 
-> Note: From revision 0.55 onwards, a QR-code for easier adding to HomeKit will be provided. The link to the supercode can be accessed by clicking on the link in the list.   
+> :information_source: From revision 0.55 onwards, a QR-code for easier adding to HomeKit will be provided. The link to the supercode can be accessed by clicking on the link in the list.   
 > <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_QR-code_rev0.png" alt="QR code" width="300"/>
 
 ***
