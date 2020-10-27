@@ -5,6 +5,7 @@
   <td><a href="#mapping-devices-to-instances">Mapping devices to instances</a></td>
   <td><a href="#turn-on-time">Turn-on time</a></td>
   <td><a href="#latching-relay">latching-relay</a></td>
+  <td><a href="#switchable-plug">Switchable Plug</a></td>
   <td><a href="#apple-tv">Apple TV</a></td>
 </tr>
 </table>   
@@ -48,6 +49,20 @@ If the `ON_Time` is set > 0 (in seconds), the entered value will be sent to the 
 #### Latching relay
 
 The `ON_Time` functionality can also be used as latching delay by setting the value to 1 (sec) virtual push button in HomeMatic, which is linked e.g. to a HMIP-PCBS & HMIP-PCBS2. More to come... :construction:
+
+### Switchable Plug
+
+The following example shows how to configure a HomeMatic switchable plug, e.g. HmIP-PSM:
+- [x] Create a new device ("New") and search / "Select" the channel 3 of the Homematic device you are looking for.
+- [x] In the next step, define the service "Switch" with subtype "Outlet".
+- [x] Define the needed HomeKit Instance and "Finish" the definition of the new device.   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img1.png" alt="pic" width="900"/> 
+
+With the three steps above allows a manual on/off of the outlet.
+> ℹ️ If energy power / consumption should be logged in Eve, the channel 6 needs to be configured accordingly. 
+
+> 💡 If only energy logging is needed, but not a manual on/off, you only need to configure channel 6, not channel 3.   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img2.png" alt="pic" width="900"/> 
 
 ### Apple TV
 Please be aware, that Apple TV OS in opposite to iOS and MacOS shows only scenes from favorites, not devices, more information find [here.](https://support.apple.com/de-de/guide/tv/atvb5f549664/14.0/tvos/14.0)
