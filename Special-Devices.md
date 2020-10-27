@@ -90,17 +90,17 @@ In the upcoming pop-up
 
 #### Example from @ChrWi with HM-LCSw1PlCTR1 and HMIP-SWDO.
 
-The garage door service retrieves information from multiple CCU devices. Thus, a garage door is created as "Special device".
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img4.png" alt="HTTP GET CALL" width="500"/>
+The garage door service retrieves information from multiple CCU devices. Thus, a garage door is created as "Special device".   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img4.png" alt="HTTP GET CALL" width="500"/>   
 
 > ⚠️ Before you move forward, please backup your HAP-HomeMatic configuration. A wrong configuration can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121). Issue solved from version 0.55 onwards.
 
-> ℹ️ If applicable, please create a new [HomeKit Instance](https://github.com/thkl/hap-homematic/wiki/instances#creating-hap-instances-for-each-room) for your garage door and [publish to HomeKit] (https://github.com/thkl/hap-homematic/wiki/instances#adding-hap-instance-in-homekit-as-a-bridge) to find the garage door later in the Apple Home or Eve App.
+> ℹ️ If applicable, please create a new [HomeKit Instance](https://github.com/thkl/hap-homematic/wiki/instances#creating-hap-instances-for-each-room) for your garage door and [publish to HomeKit](https://github.com/thkl/hap-homematic/wiki/instances#adding-hap-instance-in-homekit-as-a-bridge) to find the garage door later in the Apple Home or Eve App.
 
 A table of existing parameters [Parameterliste](https://github.com/thkl/homebridge-homematic/wiki/Garagentor) helps for the configuration.
 
 - [x] The correct addressed of the devices are linked by the "Select" button.
-This is important, as e.g. the actor is using true/false, but the sensor 1/0 values.<br><br>
+This is important, as e.g. the actor is using true/false, but the sensor 1/0 values.
 
 Mandatory values are:
 - [x] The address of the sensor for the closed garage door, e.g. HmIP-RF.0000DA00000000:1.STATE
