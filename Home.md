@@ -37,7 +37,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [Multi Channel Virtual Key](./special-devices#multi-channel-virtual-key)
    1. [HTTP Call](./special-devices#http-call)
    1. [Keymatic door](./special-devices#keymatic-door)
-   1. [Garage door](./special-devices#garage-door)
+   1. [Garage doors](./special-devices#garage-doors)
 * [Internals](./internals)
    1. [Settings](./internals#Settings)
    1. [Support](./internals#support)
