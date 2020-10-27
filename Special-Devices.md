@@ -88,10 +88,62 @@ In the upcoming pop-up
 
 ### Garage door
 
-This service pulls from multiple CCU devices.
-> ⚠️ Before you move forward, please backup your HAP-HomeMatic configuration. A wrong configuration can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121)
+#### Example from @ChrWi with HM-LCSw1PlCTR1 and HMIP-SWDO.
 
-A detailed installation guide, please find [here](https://github.com/thkl/hap-homematic/wiki/Garage-door-(based-on-HM-LC-Sw1-Pl-CT-R1-and-HMIP-SWDO)).
+The garage door service retrieves information from multiple CCU devices. Thus, a garage door is created as "Special device".
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/img4.png" alt="HTTP GET CALL" width="500"/>
+
+> ⚠️ Before you move forward, please backup your HAP-HomeMatic configuration. A wrong configuration can cause loosing the total configuration, please find also in [Issue #121](https://github.com/thkl/hap-homematic/issues/121). Issue solved from version 0.55 onwards.
+
+> ℹ️ If applicable, please create a new [HomeKit Instance](https://github.com/thkl/hap-homematic/wiki/instances#creating-hap-instances-for-each-room) for your garage door and [publish to HomeKit] (https://github.com/thkl/hap-homematic/wiki/instances#adding-hap-instance-in-homekit-as-a-bridge) to find the garage door later in the Apple Home or Eve App.
+
+A table of existing parameters [Parameterliste](https://github.com/thkl/homebridge-homematic/wiki/Garagentor) helps for the configuration.
+
+- [x] The correct addressed of the devices are linked by the "Select" button.
+This is important, as e.g. the actor is using true/false, but the sensor 1/0 values.<br><br>
+
+Mandatory values are:
+- [x] The address of the sensor for the closed garage door, e.g. HmIP-RF.0000DA00000000:1.STATE
+- [x] The value of the sensor for the closed garage door , e.g. 0
+- [x] The address of the actor which opens the garage door, e.g. BidCos-RF.OEQ0000000:1.STATE
+
+> ℹ️  In this example the CCU has an internal program for closing the actor within 1s after opening.
+
+Additional configuration:
+- [x] The message (JSON) for open actor: {"on": true, "off": false} 
+- [x] If the actor only requires an impulse, an onTime can be added to the message: {"on":true,"onTime":1}
+ (In this example, the actor will be closed after 1s)
+- [x] Sensor requery time (sec): 5
+
+Important: :eyes: 
+- [x] Please remove all grey sample values, as otherwise the configuration may get corrupt. 
+- [x] All values without " "
+- [x] Finally select the HAP Instance - z.B. "Homematic Garage" and "Finish" the configuration.
+
+> ℹ️ Especially when the garage door disappears from your list of devices or from the HAP-Homematic page, please check the config.json, 
+because default values such as the "Delay" are written into the json with every "Edit".   
+The file can be found at 📁 `/usr/local/etc/config/addons/hap-homematic`. 
+Potentially SSH should be activated in the CCU (Control Panel - Security) to access.
+
+Below a config.json of this example:
+```json
+   "name": "Garagentor",
+   "Service": "HomeMaticSPGarageDoorAccessory",
+   "instance": "fb347482-bcaf-4a85-a6b8-0c1c5e426ace",
+   "settings": {
+    "state_sensor_close": "0",
+    "state_sensor_open": "",
+    "delay_actor_open": null,
+    "delay_actor_close": null,
+    "message_actor_open": "{\"on\": true, \"off\": false}",
+    "message_actor_close": "",
+    "sensor_requery_time": 5,
+    "address_actor_open": "BidCos-RF.OEQ0000000:1.STATE",
+    "address_sensor_close": "HmIP-RF.0000DA00000000:1.STATE"
+   }
+```
+> ℹ️ Remember to restart the HAP Service after any change ("Internals / Restart HAP Service")
+
 
 #### Garage door opener with HMIP-SAM und HMIP-WGC
 
