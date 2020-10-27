@@ -10,7 +10,7 @@
   <td><a href="#multi-channel-virtual-key">Multi Channel Virtual Key</a></td>
   <td><a href="#http-call">HTTP Call</a></td>
   <td><a href="#keymatic-door">KeyMatic door</a></td>
-  <td><a href="#garage-door">Garage door</a></td>
+  <td><a href="#garage-doors">Garage doors</a></td>
 </tr>
 </table>   
 
@@ -86,7 +86,7 @@ In the upcoming pop-up
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.  
 > // This device is available from version 0.55 onwards.
 
-### Garage door
+### Garage doors
 
 #### Example from @ChrWi with HM-LCSw1PlCTR1 and HMIP-SWDO.
 
