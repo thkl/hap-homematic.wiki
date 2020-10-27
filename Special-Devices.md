@@ -1,3 +1,18 @@
+<table>
+<tr>
+    <td> <a href="#special-devices">Special devices</a></td>
+  <td> <a href="#ccu-duty-cycle">CCU Duty Cycle</a></td>
+  <td><a href="#ccu-temperature">CCU Temperature</a></td>
+  <td><a href="#fakegato-history">FakeGato History</a></td>
+  <td><a href="#multi-channel-push-button">Multi channel push button</a></td>
+  <td><a href="#multi-channel-virtual-key">Multi Channel Virtual Key</a></td>
+  <td><a href="#http-call">HTTP Call</a></td>
+  <td><a href="#keymatic-door">KeyMatic door</a></td>
+  <td><a href="#garage-door">Garage door</a></td>
+</tr>
+</table>   
+
+***
 ## Special devices
 To add and map a `special device` to a room (HAP instance, bridge), 
 - [x] choose `Special devices` in the left menubar and click on the `New`-button on the right bottom.
