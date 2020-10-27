@@ -149,9 +149,13 @@ Below a config.json of this example:
 
 The following example shows a photo documentation of working garage door opener solution for the acceleration sensor HMIP-SAM in combination with the garage door controller HmIP-WGC from the user @Icke-NOH: 
 
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_1" alt="HTTP GET CALL" width="500"/>   
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_2" alt="HTTP GET CALL" width="500"/>   
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_3" alt="HTTP GET CALL" width="500"/>   
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/garage_en/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_4" alt="HTTP GET CALL" width="500"/>   
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_1.png" alt="HTTP GET CALL" width="600"/>   
 
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_2.png" alt="HTTP GET CALL" width="600"/>   
+
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_3.png" alt="HTTP GET CALL" width="600"/>   
+
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Garagedooropener_HMIP-SAM_andHMIPWDC_4.png" alt="HTTP GET CALL" width="600"/>   
+
+More to come ...🚧 
 ***
