@@ -1,3 +1,14 @@
+<table>
+<tr>
+    <td> <a href="#variables">Variables</a></td>
+  <td> <a href="#variable-requery-time">Variable requery time</a></td>
+  <td><a href="#factor">Factor</a></td>
+  <td><a href="#trigger">Trigger</a></td>
+  <td><a href="#presence-detector">Presence detector</a></td>
+</tr>
+</table>   
+
+***
 ## Variables
 To add and map a CCU variable to a room (HAP instance, bridge), 
 - [x] choose `Variables` in the left menubar and click on the `New`-button on the right bottom.   
