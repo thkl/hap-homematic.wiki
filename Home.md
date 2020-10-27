@@ -18,7 +18,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
 * [Devices](./devices)
    1. [Publishing settings](./devices#publishing-settings)
    1. [Mapping devices to instances](./devices#mapping-devices-to-instances)
-   1. [Special mod for switches and dimmers](./devices#special-mod-for-switches-and-dimmers)
+   1. [Turn-on time](./devices#turn-on-time)
 * [Variables](./variables)
    1. [Variable requery time](./variables#variable-requery-time)
    1. [Factor](./variables#factor)
