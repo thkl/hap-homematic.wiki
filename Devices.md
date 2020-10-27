@@ -9,7 +9,7 @@
 </tr>
 </table>   
 
-
+***
 ## Devices
 
 After we have integrated all for the moment needed instances with rooms through bridges to the HomeKit-app,
