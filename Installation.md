@@ -5,6 +5,7 @@
   <td><a href="#getting-started">Getting started</a></td>
   <td><a href="#https-and-ccu-user-management">HTTPS- and CCU-User-Management</a></td>
   <td><a href="#updates">Updates</a></td>
+  <td><a href="#debmatic">debmatic Installation</a></td>
 </tr>
 </table>   
 
@@ -41,5 +42,9 @@ New available functionalities/ updates will appear within the add-on in the uppe
 Just click to update.
 
 >Note: Even if the HAP-HomeMatic add-on shows a new available version within the CCU/ Rasperrymatic, there is no need to update, as this affects normally the installer for the CCU. Why, please look [here](https://github.com/thkl/hap-homematic/wiki/prerequisites).
+
+### Debmatic
+
+Due to the fact, that a [DebMatic](http://github.com/alexreinert/debmatic) Installation does not support CCU Addons you have to install HAP manually. Please see [https://github.com/thkl/hap-homematic/blob/master/doc/debmatic.md](https://github.com/thkl/hap-homematic/blob/master/doc/debmatic.md)
 
 ***
