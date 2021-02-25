@@ -12,3 +12,4 @@
 * [Special devices](./special-devices)
 * [Internals & Support](./internals)
 * [Glossary](./glossary)
+* [Troubleshooting](./Troubleshooting)
