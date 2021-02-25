@@ -19,3 +19,10 @@ node /usr/local/addons/hap-homematic/node_modules/hap-homematic/index.js -D
 ```
 
 Hap will start with a lot of output. So you may be able to see any errors at the console
+
+
+## Running in Debug Mode
+You can simply switch into debug mode via the WebUI. Just go to Internals and activate the debug mode.
+Running in debug means a lot of output into the log so please make sure u've turned debug off again.
+
+A restart of the daemon will disable debug mode, but also purge the log.
