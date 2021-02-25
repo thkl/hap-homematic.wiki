@@ -4,7 +4,7 @@
 2. stop the service using this command: 
 
 ```
-/usr/local/config/etc/rc.d/hap-homematic stop
+/usr/local/etc/config/rc.d/hap-homematic stop
 ```
 
 3. Start hap via the commandline:
