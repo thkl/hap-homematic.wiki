@@ -47,4 +47,25 @@ Just click to update.
 
 Due to the fact, that a [DebMatic](http://github.com/alexreinert/debmatic) Installation does not support CCU Addons you have to install HAP manually. Please see [https://github.com/thkl/hap-homematic/blob/master/doc/debmatic.md](https://github.com/thkl/hap-homematic/blob/master/doc/debmatic.md)
 
+
+### running hap outside the ccu
+
+Its possible to run this outside of an ccu (sep. device), so connecting to an old ccu2 model should be possible.
+Things to do:
+
+* make sure your system has nodejs
+* create a folder where you want to install hap-homematic (eg.  /home/pi/hap-homematic)
+* cd into this folder and run the installation with npm install hap-homematic
+* create a folder where your config and persistent files should be located (eg. /home/pi/.hap-homematic)
+* run hap with 2 additional command line parameters:
+  
+```
+node /home/pi/hap-homematic/node_modules/hap-homematic/index -C /home/pi/.hap-homematic -H 192.168.xxx.xxx
+```
+
+The parameter -C should point to the configuration path and the -H should contain the hostname or ip of your ccu
+
+* Please note: You have to setup your CCU's firewall that the xml-rpc api and the script api is accessible from your device
+
+Your WebUI is now at port 9875 of your device
 ***
