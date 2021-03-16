@@ -67,5 +67,5 @@ The parameter -C should point to the configuration path and the -H should contai
 
 * Please note: You have to setup your CCU's firewall that the xml-rpc api and the script api is accessible from your device
 
-Your WebUI is now at port 9875 of your device
+Your WebUI is now at port 9874 of your device
 ***
