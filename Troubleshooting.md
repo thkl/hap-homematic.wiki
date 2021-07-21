@@ -20,6 +20,13 @@ node /usr/local/addons/hap-homematic/node_modules/hap-homematic/index.js -D
 
 Hap will start with a lot of output. So you may be able to see any errors at the console
 
+You can exit this mode by CTRL-C. The hap process will be terminated when you detach the console.
+Back to normal mode: 
+
+```
+/usr/local/etc/config/rc.d/hap-homematic start
+```
+
 
 ## Running in Debug Mode
 You can simply switch into debug mode via the WebUI. Just go to Internals and activate the debug mode.
