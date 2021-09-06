@@ -1,21 +1,27 @@
 ## Internals
 
 ### Settings
+<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
+
+#### CCU-User-Management
+- [x] `Use CCU authentification` is an optional security extension for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.  
 
 #### HTTPS
-- [x] If you are you are using **HTTPS** in your CCU: Enable `HTTPS` also for the HAP-HomeMatic configuration page.                                  
+- [x] If you are you are using **HTTPS** in your CCU: Enable `Use HTTPS` also for the HAP-HomeMatic configuration page.                                  
  HAP-HomeMatic will use the self-signed TLS-certificate from your CCU.
-#### CCU-User-Management
-- [x] Usage of `CCU authentification` as an optional security extension for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.  
 
 #### Monitoring
 - [x] Use `Enable Monitoring`, when your Rasperrymatic should relaunch services after a crash.
 
-#### Eve History
-- [x] Use `Disable Eve History`, if you do not use the Eve-app in iOS.   
+#### Cache
+- [x] Use `Force Cache usage`, when your HAP-HomeMatic should force using the cache instead of .
+
+#### Apple Home / Eve Compatiblity
+- [x] Use `Apple Home Compatibility`, if you do not use the Eve-app in iOS.   
 > :information_source: Please have also a look at [FakeGato History](#fakegato-history), if you use Eve history respective FakeGato.
 
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
+#### Watchdog
+- [x] Define a timeout (in sec) for restarting the HAP-HomeMatic service in case of failure or non-responsiveness. Otherwise set 0 for disabling the watchdog.
 
 ### Support
 If you want to **add a devices** you own, which is currently not supported, u may help the developer:
