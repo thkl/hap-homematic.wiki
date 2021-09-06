@@ -1,7 +1,7 @@
 ## Internals
 
 ### Settings
-<img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_HTTPS-AUTHENTIFICATION_rev0.PNG" alt="HTTPS-AUTH-Picture" width="500"/>
+<img src="https://raw.githubusercontent.com/thkl/hap-homematic/NewUI/doc/settings.png" alt="HTTPS-AUTH-Picture" width="800"/>
 
 #### CCU-User-Management
 - [x] `Use CCU authentification` is an optional security extension for HAP-HomeMatic: If option is turned on, you have to call as <u>CCU-admin</u> the configuration page from your CCU-WebUI-system preference page to use a valid session. Other users are excluded.  
