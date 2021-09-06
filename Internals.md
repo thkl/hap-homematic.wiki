@@ -14,7 +14,7 @@
 - [x] Use `Enable Monitoring`, when your Rasperrymatic should relaunch services after a crash.
 
 #### Cache
-- [x] Use `Force Cache usage`, when your HAP-HomeMatic should force using the cache instead of .
+- [x] Use `Force Cache usage`, when your HAP-HomeMatic should force using the cache instead of raw data.
 
 #### Apple Home / Eve Compatiblity
 - [x] Use `Apple Home Compatibility`, if you do not use the Eve-app in iOS.   
