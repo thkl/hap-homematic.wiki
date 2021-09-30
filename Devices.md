@@ -1,6 +1,6 @@
 <table>
 <tr>
-    <td> <a href="#devices">Devices</a></td>
+  <td> <a href="#devices">Devices</a></td>
   <td> <a href="#publishing-settings">Publishing settings</a></td>
   <td><a href="#mapping-devices-to-instances">Mapping devices to instances</a></td>
   <td><a href="#turn-on-time">Turn-on time</a></td>
