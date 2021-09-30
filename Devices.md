@@ -83,9 +83,9 @@ The following example from @dkrizic shows how to configure a HmIP-BSM in combina
 
 As a result you have programmable switches that can be coupled with the actual HomeKit lamp by defining suitable actions in the setting of each channel:
 
-- [x] <img src="BSM-1 to be added"/> <br>
-- [x] <img src="BSM-2 to be added"/> <br>
-- [x] <img src="BSM-3 to be added"/> <br>
+- [x] <img src="https://user-images.githubusercontent.com/52505025/135508540-36dcf2f4-217f-4ca3-b75c-b1f2e8b9a315.png"/> <br>
+- [x] <img src="https://user-images.githubusercontent.com/52505025/135508547-c431a409-19f5-4041-a580-c767110509d8.png"/> <br>
+- [x] <img src="https://user-images.githubusercontent.com/52505025/135508552-fae7fffc-3be7-45b8-b8a3-9de872d93899.png"/> <br>
 
 > 💡 Upon light on you can configure the level (0-100%) and the color. The result is, that the switch behaves like expected and the lamp receives permanent color.
 
