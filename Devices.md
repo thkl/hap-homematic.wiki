@@ -7,6 +7,7 @@
   <td><a href="#latching-relay">latching-relay</a></td>
   <td><a href="#switchable-plug">Switchable Plug</a></td>
   <td><a href="#apple-tv">Apple TV</a></td>
+  <td><a href="#switch-color">Programmable Switch</a></td>
 </tr>
 </table>   
 
@@ -66,4 +67,26 @@ With the three steps above allows a manual on/off of the outlet.
 
 ### Apple TV
 Please be aware, that Apple TV OS in opposite to iOS and MacOS shows only scenes from favorites, not devices, more information find [here.](https://support.apple.com/de-de/guide/tv/atvb5f549664/14.0/tvos/14.0)
+
+### Programmable Switch
+
+The following example from @dkrizic shows how to configure a HmIP-BSM in combination with a VOCOLinc L3 bulb that can be fully controlled via HomeKit via Wifi and prefers to receive constant power. The BSM shall deliver constant power and control the colors of the bulb.
+- [x] Create a new device ("New") and search / "Select" the channel 1 (Sensor for light off) of the HmIP-BSM.
+- [x] In the next step, define the service "HomeMaticKeyAccessory".
+- [x] Define the needed HomeKit Instance and "Finish" the definition of the new device.   
+- [x] Create a new device ("New") and search / "Select" the channel 2 (Sensor for light on) of the HmIP-BSM.
+- [x] In the next step, define the service "HomeMaticKeyAccessory".
+- [x] Define the needed HomeKit Instance and "Finish" the definition of the new device.
+<img src="https://user-images.githubusercontent.com/1181349/93856999-2ef2c480-fcba-11ea-96c9-ee70868694ab.png"/> <br>
+
+> ℹ️ Channel 1 ,2 and 3 (Actor for the light) are coupled by default. They need to be decoupled. The actor is configured to be permanently on.
+
+As a result you have programmable switches that can be coupled with the actual HomeKit lamp by defining suitable actions in the setting of each channel:
+
+- [x] <img src="BSM-1 to be added"/> <br>
+- [x] <img src="BSM-2 to be added"/> <br>
+- [x] <img src="BSM-3 to be added"/> <br>
+
+> 💡 Upon light on you can configure the level (0-100%) and the color. The result is, that the switch behaves like expected and the lamp receives permanent color.
+
 ***
