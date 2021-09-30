@@ -7,7 +7,7 @@
   <td><a href="#latching-relay">latching-relay</a></td>
   <td><a href="#switchable-plug">Switchable Plug</a></td>
   <td><a href="#apple-tv">Apple TV</a></td>
-  <td><a href="#switch-color">Programmable Switch</a></td>
+  <td><a href="#programmable-switch">Programmable Switch</a></td>
 </tr>
 </table>   
 
