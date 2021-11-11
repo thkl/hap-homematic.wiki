@@ -23,6 +23,7 @@ _Note: If you are searching for a homebridge version, please find there the add-
    1. [Turn-on time](./devices#turn-on-time)
    1. [Switchable Plug](./devices#switchable-plug)
    1. [Apple TV](./devices#apple-tv)
+   1. [Programmable Switch](./devices#programmable-switch)
 * [Variables](./variables)
    1. [Variable requery time](./variables#variable-requery-time)
    1. [Factor](./variables#factor)
