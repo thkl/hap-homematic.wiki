@@ -75,6 +75,9 @@ In the upcoming pop-up
 - [x] map to the correct room in HomeKit by choosing the corresponding `Instance`.   
 > ℹ️ It is possible to assign a device to more than 1 room/ instance by using the `Add to another instance`-button. 
 
+For more complex calls it might be better to define a script within a CCU program that is executed by pressing a key of a virtual device.
+See [Issue #549](https://github.com/thkl/hap-homematic/issues/549)
+
 ### KeyMatic door
 
 In the upcoming pop-up  
