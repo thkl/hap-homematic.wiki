@@ -69,6 +69,3 @@ The parameter -C should point to the configuration path and the -H should contai
 
 Your WebUI is now at port 9874 of your device
 ***
-
-### Avoid Hue devices within HAP
-In order to avoid loops don‘t add Hue devices from CCU via HAP for HomeKit. See #536
