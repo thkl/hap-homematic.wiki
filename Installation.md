@@ -71,4 +71,4 @@ Your WebUI is now at port 9874 of your device
 ***
 
 ### Avoid Hue devices within HAP
-In order to avoid loops don‘t add Hue devices from CCU via HAP for HomeKit. See
+In order to avoid loops don‘t add Hue devices from CCU via HAP for HomeKit. See #536
