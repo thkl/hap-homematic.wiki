@@ -18,7 +18,7 @@ In the upcoming pop-up
 <img src="https://github.com/thkl/hap-homematic/blob/master/doc/wiki/hap_hm_Variables2_rev0.PNG" alt="Variables" width="500"/>   
 
 - [x] change the variable name to be appeared in HomeKit in the field `HomeKit Name`,
-> :bulb: Try to choose a self-speaking name. There is no need to indicate the room in the device name, as it will combine within iOS by HomeKit itself.
+> :bulb: Try to choose a self-speaking name. There is no need to indicate the room in the device name, as it will combine within iOS by HomeKit itself. However no special character (Umlaute, Sonderzeichen) please!
 - [x] assign a [`Service`](#services) from the context-sensitive drop-down field (please find the description of a `Service` below the selection),
 - [x] assign a `Instance` from the drop-down field to map to the correct room in HomeKit,
 - [x] select a [`Subytype of device`](#subytypes-of-devices) from the context-sensitive drop-down field (if applicable, only appears, when more than 1 possibility is existing)   
