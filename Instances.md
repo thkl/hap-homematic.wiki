@@ -20,7 +20,7 @@ In the next steps we will creating instances in HAP-HomeMatic, link each of them
 
 To add an HAP instance, 
 - [x] choose `Edit HomeKit instance` in the left menubar and click on the `New`-button on the right bottom,
-- [x] enter the room name to be appeared in HomeKit in the field `HomeKit instance name`,
+- [x] enter the room name to be appeared in HomeKit in the field `HomeKit instance name`, avoid any special characters!
 - [x] assign the `HomeMatic room` from the drop-down field,
 - [x] and repeat the last three steps for each room you want to use within your HomeKit app:  
 
