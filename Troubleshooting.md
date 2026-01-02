@@ -43,13 +43,17 @@ A restart of the daemon will disable debug mode, but also purge the log.
 
 The easiest way is to use the "Force Cache usage" within "Internals" See [Internals & Support](https://github.com/thkl/hap-homematic/wiki/internals)
 
-If this does not help
+If this does not help (see [#614](https://github.com/thkl/hap-homematic/issues/614)):
 1. Log into your CCU via SSH
-2. Delete the following files... 
+2. Stop the service with
+`start-stop-daemon --stop --quiet  --oknodo  --retry 5  --pidfile /var/run/hap-homematic.pid`
+3. Delete the content of
+`/usr/local/etc/config/addons/hap-homematic/persist`
+4. Check that "hap-homematic.pid" is no longer existing in `/var/run` (or delete file manually)
+5. Restart the service with
+`start-stop-daemon --start --quiet --oknodo --make-pidfile --background  --pidfile /var/run/hap-homematic.pid --exec node /usr/local/addons/hap-homematic/node_modules/hap-homematic/index.js`
 
-```
-TBD
-```
+
 
 ## Further Troubleshooting (summary of e.g. issue #710)
 
@@ -74,6 +78,13 @@ Du kannst den Inhalt der Dateien mit [https://jsonlint.com/](https://jsonlint.co
 * Save
 * Restart HAP
 
+
 ## HAP instances
 
-Settings allow to enable/disable the publication of an instance - independent of having a device allocated to an instance.
+1. Settings allow to enable/disable the publication of an instance - independent of having a device allocated to an instance.
+2. In case of issues, please delete the related Instance file from `/usr/local/etc/config/addons/hap-homematic/persist`
+
+
+## HAP configuration not accessible 
+
+1. Ensure correct firewall configuration within your CCU. See [Installation](https://github.com/thkl/hap-homematic/wiki/installation#ccu-firewall). Every HAP instance requires one port!
