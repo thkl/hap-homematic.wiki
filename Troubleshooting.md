@@ -78,6 +78,8 @@ Du kannst den Inhalt der Dateien mit [https://jsonlint.com/](https://jsonlint.co
 * Save
 * Restart HAP
 
+6. For monitoring the service status you might use the script according to https://github.com/thkl/hap-homematic/issues/614#issuecomment-1807680457
+
 
 ## HAP instances
 
