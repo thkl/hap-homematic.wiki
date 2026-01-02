@@ -89,6 +89,11 @@ As a result you have programmable switches that can be coupled with the actual H
 
 > 💡 Upon light on you can configure the level (0-100%) and the color. The result is, that the switch behaves like expected and the lamp receives permanent color.
 
+### HmIP-BROLL
+Regarding a better UX please carefully check
+1. https://github.com/thkl/hap-homematic/issues/290#issuecomment-812669271
+2. https://github.com/thkl/hap-homematic/issues/685
+
 ***
 ### Avoid Hue devices within HAP
 In order to avoid loops don‘t add Hue devices from CCU via HAP for HomeKit. See [#536](https://github.com/thkl/hap-homematic/issues/536)
