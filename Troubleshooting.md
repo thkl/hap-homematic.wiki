@@ -57,11 +57,11 @@ TBD
 ```
  /usr/local/etc/config/addons/hap-homematic/******.crash (whatever the hap-homematic.log is highlighting)
 ```
-2. Log into your CCU via SSH and analyze the following file(s):
+2. Log into your CCU via SSH and analyze the files within
 ```
 /etc/config/addons/hap-homematic
 ```
-3. Check correct JSON syntax for config.json, devices.json, rooms.json, programs.json and variables.json
+3. Check correct JSON syntax especially for config.json, devices.json, rooms.json, programs.json and variables.json
 Du kannst den Inhalt der Dateien mit [https://jsonlint.com/](https://jsonlint.com/) auf korrekte Formatierung prüfen.
 
 4. Ensure that you always delete device / programs / parameters **always** first in HAP before deleting them in the CCU.
