@@ -88,3 +88,7 @@ Du kannst den Inhalt der Dateien mit [https://jsonlint.com/](https://jsonlint.co
 1. Settings allow to enable/disable the publication of an instance - independent of having a device allocated to an instance.
 2. In case of issues, please delete the related Instance file from `/usr/local/etc/config/addons/hap-homematic/persist`
 3. Ensure correct firewall configuration within your CCU. See [Installation](https://github.com/thkl/hap-homematic/wiki/installation#ccu-firewall). Every HAP instance requires one port!
+
+
+## Hue devices
+See [Avoid hue devices](https://github.com/thkl/hap-homematic/wiki/devices#avoid-hue-devices-within-hap)
