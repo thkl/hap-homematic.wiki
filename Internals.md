@@ -23,6 +23,20 @@
 #### Watchdog
 - [x] Define a timeout (in sec) for restarting the HAP-HomeMatic service in case of failure or non-responsiveness. Otherwise set 0 for disabling the watchdog.
 
+### Changelog
+
+Does what is expected.
+
+### Enable Debug
+
+Turns on / off the debug mode. 
+On = "Disable Debug"
+Off = "Enable Debug"
+
+### Download log
+
+The file can be found in :file_folder:  `/var/log/hap-homematic.log` by using SSH or CuXD on your CCU, 
+
 ### Support
 If you want to **add a devices** you own, which is currently not supported, u may help the developer:
 - [x] Click on Support-button in the left side menu bar.
@@ -42,19 +56,6 @@ A backup and restore functionality can be used by simple clicking the `Backup` b
 
 If new devices are added to the CCU, the device will appear only with its HomeMatic denotation, e.g. HM-LC-Sw4-PCB.
 To show the correct name also in HAP-HomeMatic, please push also the `CCU Cache Refresh`-button on the menu on the left side in HAP-HomeMatic afterwards.
-
-### Changelog
-
-Does what is expected.
-
-### Debugging mode
-
-Turns on/ off the debug mode.
-
-### Download log
-
-Direct download-link the Hap-HomeMatic log file `hap-homematic-log.txt`. 
-> :information_source: If you prefer to find the file by using SSH or CuXD on your CCU, the file can be found in :file_folder:  `/var/log/hap-homematic.log`.
 
 ### Restart HAP-HomeMatic
 
