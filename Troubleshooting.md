@@ -47,12 +47,12 @@ If this does not help (see [#614](https://github.com/thkl/hap-homematic/issues/6
 1. Log into your CCU via SSH
 2. Stop the service with
 `start-stop-daemon --stop --quiet  --oknodo  --retry 5  --pidfile /var/run/hap-homematic.pid`
+3. Delete `/etc/config/addons/hap-homematic/evdps.json`(cache file)
 3. Delete the content of
 `/usr/local/etc/config/addons/hap-homematic/persist`
 4. Check that "hap-homematic.pid" is no longer existing in `/var/run` (or delete file manually)
 5. Restart the service with
 `start-stop-daemon --start --quiet --oknodo --make-pidfile --background  --pidfile /var/run/hap-homematic.pid --exec node /usr/local/addons/hap-homematic/node_modules/hap-homematic/index.js`
-
 
 
 ## Further Troubleshooting (summary of e.g. issue #710)
@@ -66,7 +66,7 @@ If this does not help (see [#614](https://github.com/thkl/hap-homematic/issues/6
 /etc/config/addons/hap-homematic
 ```
 3. Check correct JSON syntax especially for config.json, devices.json, rooms.json, programs.json and variables.json
-Du kannst den Inhalt der Dateien mit [https://jsonlint.com/](https://jsonlint.com/) auf korrekte Formatierung prüfen.
+based on e.g. [https://jsonlint.com/](https://jsonlint.com/).
 
 4. Ensure that you always delete device / programs / parameters **always** first in HAP before deleting them in the CCU.
 
@@ -85,10 +85,14 @@ Du kannst den Inhalt der Dateien mit [https://jsonlint.com/](https://jsonlint.co
 
 ## HAP instances
 
-1. Settings allow to enable/disable the publication of an instance - independent of having a device allocated to an instance.
+1. The HAP settings allow to enable/disable the publication of an instance - independent of having a device allocated to an instance.
 2. In case of issues, please delete the related Instance file from `/usr/local/etc/config/addons/hap-homematic/persist`
 3. Ensure correct firewall configuration within your CCU. See [Installation](https://github.com/thkl/hap-homematic/wiki/installation#ccu-firewall). Every HAP instance requires one port!
-
+4. If you need to clean-up a specific instance 
+* search for the instance within `/etc/config/addons/hap-homematic/config.json`
+* choose the value of the user parameter without the : -> e.g. 12:34:56:e9:9e:0c results into 123456E99E0C
+* within persist folder delete the files „AccessoryInfo.123456E99E0C.json and „Identifier.123456E99E0C.json“
+* restart HAP
 
 ## Hue devices
 See [Avoid hue devices](https://github.com/thkl/hap-homematic/wiki/devices#avoid-hue-devices-within-hap)
